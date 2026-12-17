@@ -1,0 +1,13 @@
+{
+  "golpeRey": { "escena": "e1", "palabra": "odiando", "offset": 7 },
+  "reyCaeFrames": 13,
+  "reyRebote": 8,
+  "jugadas": { "escena": "e2", "palabra": "En", "offset": 16, "cada": 19, "total": 15 },
+  "relojes": [
+    { "escena": "e3", "palabra": "Boris", "offset": 3 },
+    { "escena": "e3", "palabra": "soviética", "offset": 4 }
+  ],
+  "derribos": { "escena": "e3", "palabra": "Aplastó", "offset": 12, "cada": 9, "total": 6, "caida": 10 },
+  "corona": { "escena": "e4", "palabra": "corona", "offset": 0, "masa": 1, "rigidez": 40, "amortiguacion": 3.5 },
+  "lluvia": { "desde": "e5", "hasta": "e6" }
+}

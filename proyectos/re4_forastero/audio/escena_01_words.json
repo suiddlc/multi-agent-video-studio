@@ -1,0 +1,102 @@
+[
+ {
+  "palabra": "Entras",
+  "inicio_ms": 0,
+  "duracion_ms": 383
+ },
+ {
+  "palabra": "a",
+  "inicio_ms": 453,
+  "duracion_ms": 90
+ },
+ {
+  "palabra": "un",
+  "inicio_ms": 543,
+  "duracion_ms": 90
+ },
+ {
+  "palabra": "pueblo",
+  "inicio_ms": 650,
+  "duracion_ms": 569
+ },
+ {
+  "palabra": "donde",
+  "inicio_ms": 1393,
+  "duracion_ms": 267
+ },
+ {
+  "palabra": "nadie",
+  "inicio_ms": 1707,
+  "duracion_ms": 267
+ },
+ {
+  "palabra": "te",
+  "inicio_ms": 2020,
+  "duracion_ms": 90
+ },
+ {
+  "palabra": "dirige",
+  "inicio_ms": 2148,
+  "duracion_ms": 348
+ },
+ {
+  "palabra": "la",
+  "inicio_ms": 2531,
+  "duracion_ms": 90
+ },
+ {
+  "palabra": "palabra.",
+  "inicio_ms": 2647,
+  "duracion_ms": 743
+ },
+ {
+  "palabra": "Hasta",
+  "inicio_ms": 3840,
+  "duracion_ms": 267
+ },
+ {
+  "palabra": "que",
+  "inicio_ms": 4165,
+  "duracion_ms": 93
+ },
+ {
+  "palabra": "uno",
+  "inicio_ms": 4328,
+  "duracion_ms": 162
+ },
+ {
+  "palabra": "te",
+  "inicio_ms": 4537,
+  "duracion_ms": 90
+ },
+ {
+  "palabra": "señala",
+  "inicio_ms": 4653,
+  "duracion_ms": 511
+ },
+ {
+  "palabra": "y",
+  "inicio_ms": 5222,
+  "duracion_ms": 90
+ },
+ {
+  "palabra": "grita:",
+  "inicio_ms": 5349,
+  "duracion_ms": 720
+ },
+ {
+  "palabra": "¡Un",
+  "inicio_ms": 6419,
+  "duracion_ms": 151
+ },
+ {
+  "palabra": "forastero!",
+  "inicio_ms": 6616,
+  "duracion_ms": 546
+ },
+ {
+  "palabra": "¡Agárrenlo!",
+  "inicio_ms": 7185,
+  "duracion_ms": 906
+ }
+]

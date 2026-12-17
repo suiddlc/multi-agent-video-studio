@@ -1,0 +1,112 @@
+[
+  {
+    "palabra": "Toca",
+    "inicio_ms": 0,
+    "duracion_ms": 290
+  },
+  {
+    "palabra": "una",
+    "inicio_ms": 290,
+    "duracion_ms": 180
+  },
+  {
+    "palabra": "puerta",
+    "inicio_ms": 470,
+    "duracion_ms": 340
+  },
+  {
+    "palabra": "y",
+    "inicio_ms": 1338,
+    "duracion_ms": 110
+  },
+  {
+    "palabra": "enseña",
+    "inicio_ms": 1448,
+    "duracion_ms": 560
+  },
+  {
+    "palabra": "una",
+    "inicio_ms": 2008,
+    "duracion_ms": 180
+  },
+  {
+    "palabra": "foto.",
+    "inicio_ms": 2188,
+    "duracion_ms": 340
+  },
+  {
+    "palabra": "El",
+    "inicio_ms": 3274,
+    "duracion_ms": 110
+  },
+  {
+    "palabra": "aldeano",
+    "inicio_ms": 3384,
+    "duracion_ms": 520
+  },
+  {
+    "palabra": "la",
+    "inicio_ms": 3904,
+    "duracion_ms": 160
+  },
+  {
+    "palabra": "mira...",
+    "inicio_ms": 4064,
+    "duracion_ms": 240
+  },
+  {
+    "palabra": "¡y",
+    "inicio_ms": 5295,
+    "duracion_ms": 130
+  },
+  {
+    "palabra": "agarra",
+    "inicio_ms": 5425,
+    "duracion_ms": 440
+  },
+  {
+    "palabra": "un",
+    "inicio_ms": 5865,
+    "duracion_ms": 220
+  },
+  {
+    "palabra": "hacha!",
+    "inicio_ms": 6085,
+    "duracion_ms": 420
+  },
+  {
+    "palabra": "Afuera,",
+    "inicio_ms": 7183,
+    "duracion_ms": 410
+  },
+  {
+    "palabra": "los",
+    "inicio_ms": 7753,
+    "duracion_ms": 90
+  },
+  {
+    "palabra": "demás",
+    "inicio_ms": 7843,
+    "duracion_ms": 310
+  },
+  {
+    "palabra": "ya",
+    "inicio_ms": 8153,
+    "duracion_ms": 340
+  },
+  {
+    "palabra": "se",
+    "inicio_ms": 8493,
+    "duracion_ms": 180
+  },
+  {
+    "palabra": "están",
+    "inicio_ms": 8673,
+    "duracion_ms": 320
+  },
+  {
+    "palabra": "reuniendo.",
+    "inicio_ms": 8993,
+    "duracion_ms": 620
+  }
+]

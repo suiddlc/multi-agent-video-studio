@@ -1,0 +1,147 @@
+[
+  {
+    "palabra": "Subí",
+    "inicio_ms": 0,
+    "duracion_ms": 340
+  },
+  {
+    "palabra": "la",
+    "inicio_ms": 340,
+    "duracion_ms": 100
+  },
+  {
+    "palabra": "escalera",
+    "inicio_ms": 440,
+    "duracion_ms": 480
+  },
+  {
+    "palabra": "de",
+    "inicio_ms": 920,
+    "duracion_ms": 80
+  },
+  {
+    "palabra": "caracol",
+    "inicio_ms": 1000,
+    "duracion_ms": 520
+  },
+  {
+    "palabra": "Cada",
+    "inicio_ms": 1900,
+    "duracion_ms": 200
+  },
+  {
+    "palabra": "peldaño",
+    "inicio_ms": 2100,
+    "duracion_ms": 540
+  },
+  {
+    "palabra": "devolvía",
+    "inicio_ms": 2640,
+    "duracion_ms": 500
+  },
+  {
+    "palabra": "un",
+    "inicio_ms": 3140,
+    "duracion_ms": 160
+  },
+  {
+    "palabra": "eco",
+    "inicio_ms": 3300,
+    "duracion_ms": 200
+  },
+  {
+    "palabra": "que",
+    "inicio_ms": 3500,
+    "duracion_ms": 180
+  },
+  {
+    "palabra": "no",
+    "inicio_ms": 3680,
+    "duracion_ms": 180
+  },
+  {
+    "palabra": "coincidía",
+    "inicio_ms": 3860,
+    "duracion_ms": 660
+  },
+  {
+    "palabra": "con",
+    "inicio_ms": 4520,
+    "duracion_ms": 160
+  },
+  {
+    "palabra": "mis",
+    "inicio_ms": 4680,
+    "duracion_ms": 160
+  },
+  {
+    "palabra": "pasos",
+    "inicio_ms": 4840,
+    "duracion_ms": 580
+  },
+  {
+    "palabra": "Arriba",
+    "inicio_ms": 5800,
+    "duracion_ms": 460
+  },
+  {
+    "palabra": "la",
+    "inicio_ms": 6420,
+    "duracion_ms": 60
+  },
+  {
+    "palabra": "linterna",
+    "inicio_ms": 6480,
+    "duracion_ms": 480
+  },
+  {
+    "palabra": "del",
+    "inicio_ms": 6960,
+    "duracion_ms": 120
+  },
+  {
+    "palabra": "faro",
+    "inicio_ms": 7080,
+    "duracion_ms": 360
+  },
+  {
+    "palabra": "seguía",
+    "inicio_ms": 7440,
+    "duracion_ms": 320
+  },
+  {
+    "palabra": "girando",
+    "inicio_ms": 7760,
+    "duracion_ms": 560
+  },
+  {
+    "palabra": "aunque",
+    "inicio_ms": 8620,
+    "duracion_ms": 200
+  },
+  {
+    "palabra": "el",
+    "inicio_ms": 8820,
+    "duracion_ms": 160
+  },
+  {
+    "palabra": "mecanismo",
+    "inicio_ms": 8980,
+    "duracion_ms": 520
+  },
+  {
+    "palabra": "llevaba",
+    "inicio_ms": 9500,
+    "duracion_ms": 420
+  },
+  {
+    "palabra": "décadas",
+    "inicio_ms": 9920,
+    "duracion_ms": 420
+  },
+  {
+    "palabra": "oxidado",
+    "inicio_ms": 10340,
+    "duracion_ms": 580
+  }
+]

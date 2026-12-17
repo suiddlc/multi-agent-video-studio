@@ -1,0 +1,82 @@
+[
+  {
+    "palabra": "Cualquiera",
+    "inicio_ms": 0,
+    "duracion_ms": 490
+  },
+  {
+    "palabra": "saldría",
+    "inicio_ms": 490,
+    "duracion_ms": 640
+  },
+  {
+    "palabra": "corriendo.",
+    "inicio_ms": 1130,
+    "duracion_ms": 560
+  },
+  {
+    "palabra": "Él",
+    "inicio_ms": 2239,
+    "duracion_ms": 190
+  },
+  {
+    "palabra": "no",
+    "inicio_ms": 2429,
+    "duracion_ms": 180
+  },
+  {
+    "palabra": "puede.",
+    "inicio_ms": 2609,
+    "duracion_ms": 380
+  },
+  {
+    "palabra": "Tiene",
+    "inicio_ms": 3566,
+    "duracion_ms": 330
+  },
+  {
+    "palabra": "que",
+    "inicio_ms": 3896,
+    "duracion_ms": 180
+  },
+  {
+    "palabra": "entrar.",
+    "inicio_ms": 4076,
+    "duracion_ms": 380
+  },
+  {
+    "palabra": "Él",
+    "inicio_ms": 5157,
+    "duracion_ms": 170
+  },
+  {
+    "palabra": "solo,",
+    "inicio_ms": 5327,
+    "duracion_ms": 320
+  },
+  {
+    "palabra": "en",
+    "inicio_ms": 6192,
+    "duracion_ms": 130
+  },
+  {
+    "palabra": "la",
+    "inicio_ms": 6322,
+    "duracion_ms": 120
+  },
+  {
+    "palabra": "boca",
+    "inicio_ms": 6442,
+    "duracion_ms": 280
+  },
+  {
+    "palabra": "del",
+    "inicio_ms": 6722,
+    "duracion_ms": 300
+  },
+  {
+    "palabra": "lobo.",
+    "inicio_ms": 7022,
+    "duracion_ms": 340
+  }
+]

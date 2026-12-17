@@ -1,0 +1,127 @@
+[
+  {
+    "palabra": "En",
+    "inicio_ms": 0,
+    "duracion_ms": 120
+  },
+  {
+    "palabra": "la",
+    "inicio_ms": 120,
+    "duracion_ms": 100
+  },
+  {
+    "palabra": "mesa",
+    "inicio_ms": 220,
+    "duracion_ms": 260
+  },
+  {
+    "palabra": "había",
+    "inicio_ms": 480,
+    "duracion_ms": 300
+  },
+  {
+    "palabra": "un",
+    "inicio_ms": 780,
+    "duracion_ms": 260
+  },
+  {
+    "palabra": "cuaderno",
+    "inicio_ms": 1040,
+    "duracion_ms": 540
+  },
+  {
+    "palabra": "abierto",
+    "inicio_ms": 1580,
+    "duracion_ms": 440
+  },
+  {
+    "palabra": "La",
+    "inicio_ms": 2440,
+    "duracion_ms": 140
+  },
+  {
+    "palabra": "última",
+    "inicio_ms": 2580,
+    "duracion_ms": 300
+  },
+  {
+    "palabra": "entrada",
+    "inicio_ms": 2880,
+    "duracion_ms": 460
+  },
+  {
+    "palabra": "tenía",
+    "inicio_ms": 3340,
+    "duracion_ms": 360
+  },
+  {
+    "palabra": "fecha",
+    "inicio_ms": 3700,
+    "duracion_ms": 400
+  },
+  {
+    "palabra": "de",
+    "inicio_ms": 4100,
+    "duracion_ms": 120
+  },
+  {
+    "palabra": "esta",
+    "inicio_ms": 4220,
+    "duracion_ms": 180
+  },
+  {
+    "palabra": "misma",
+    "inicio_ms": 4400,
+    "duracion_ms": 260
+  },
+  {
+    "palabra": "noche",
+    "inicio_ms": 4660,
+    "duracion_ms": 460
+  },
+  {
+    "palabra": "aunque",
+    "inicio_ms": 5440,
+    "duracion_ms": 200
+  },
+  {
+    "palabra": "el",
+    "inicio_ms": 5640,
+    "duracion_ms": 140
+  },
+  {
+    "palabra": "papel",
+    "inicio_ms": 5780,
+    "duracion_ms": 240
+  },
+  {
+    "palabra": "estaba",
+    "inicio_ms": 6020,
+    "duracion_ms": 400
+  },
+  {
+    "palabra": "amarillento",
+    "inicio_ms": 6420,
+    "duracion_ms": 680
+  },
+  {
+    "palabra": "y",
+    "inicio_ms": 7100,
+    "duracion_ms": 120
+  },
+  {
+    "palabra": "la",
+    "inicio_ms": 7220,
+    "duracion_ms": 120
+  },
+  {
+    "palabra": "tinta",
+    "inicio_ms": 7340,
+    "duracion_ms": 400
+  },
+  {
+    "palabra": "seca",
+    "inicio_ms": 7740,
+    "duracion_ms": 460
+  }
+]

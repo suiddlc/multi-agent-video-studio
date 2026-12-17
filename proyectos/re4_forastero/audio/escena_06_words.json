@@ -1,0 +1,62 @@
+[
+ {
+  "palabra": "No",
+  "inicio_ms": 0,
+  "duracion_ms": 174
+ },
+ {
+  "palabra": "querían",
+  "inicio_ms": 232,
+  "duracion_ms": 685
+ },
+ {
+  "palabra": "matarte",
+  "inicio_ms": 1068,
+  "duracion_ms": 465
+ },
+ {
+  "palabra": "por",
+  "inicio_ms": 1579,
+  "duracion_ms": 116
+ },
+ {
+  "palabra": "accidente.",
+  "inicio_ms": 1730,
+  "duracion_ms": 964
+ },
+ {
+  "palabra": "Te",
+  "inicio_ms": 3194,
+  "duracion_ms": 163
+ },
+ {
+  "palabra": "estaban",
+  "inicio_ms": 3391,
+  "duracion_ms": 325
+ },
+ {
+  "palabra": "probando",
+  "inicio_ms": 3763,
+  "duracion_ms": 522
+ },
+ {
+  "palabra": "desde",
+  "inicio_ms": 4332,
+  "duracion_ms": 232
+ },
+ {
+  "palabra": "el",
+  "inicio_ms": 4599,
+  "duracion_ms": 90
+ },
+ {
+  "palabra": "primer",
+  "inicio_ms": 4715,
+  "duracion_ms": 290
+ },
+ {
+  "palabra": "segundo.",
+  "inicio_ms": 5063,
+  "duracion_ms": 825
+ }
+]

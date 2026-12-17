@@ -1,0 +1,127 @@
+[
+  {
+    "palabra": "La",
+    "inicio_ms": 0,
+    "duracion_ms": 120
+  },
+  {
+    "palabra": "puerta",
+    "inicio_ms": 120,
+    "duracion_ms": 240
+  },
+  {
+    "palabra": "cedió",
+    "inicio_ms": 360,
+    "duracion_ms": 440
+  },
+  {
+    "palabra": "sin",
+    "inicio_ms": 800,
+    "duracion_ms": 220
+  },
+  {
+    "palabra": "un",
+    "inicio_ms": 1020,
+    "duracion_ms": 120
+  },
+  {
+    "palabra": "crujido",
+    "inicio_ms": 1140,
+    "duracion_ms": 600
+  },
+  {
+    "palabra": "El",
+    "inicio_ms": 2240,
+    "duracion_ms": 140
+  },
+  {
+    "palabra": "aire",
+    "inicio_ms": 2380,
+    "duracion_ms": 220
+  },
+  {
+    "palabra": "dentro",
+    "inicio_ms": 2600,
+    "duracion_ms": 220
+  },
+  {
+    "palabra": "estaba",
+    "inicio_ms": 2820,
+    "duracion_ms": 420
+  },
+  {
+    "palabra": "quieto",
+    "inicio_ms": 3240,
+    "duracion_ms": 560
+  },
+  {
+    "palabra": "demasiado",
+    "inicio_ms": 3900,
+    "duracion_ms": 320
+  },
+  {
+    "palabra": "quieto",
+    "inicio_ms": 4220,
+    "duracion_ms": 840
+  },
+  {
+    "palabra": "como",
+    "inicio_ms": 5120,
+    "duracion_ms": 140
+  },
+  {
+    "palabra": "si",
+    "inicio_ms": 5260,
+    "duracion_ms": 180
+  },
+  {
+    "palabra": "alguien",
+    "inicio_ms": 5440,
+    "duracion_ms": 280
+  },
+  {
+    "palabra": "hubiera",
+    "inicio_ms": 5720,
+    "duracion_ms": 420
+  },
+  {
+    "palabra": "cerrado",
+    "inicio_ms": 6140,
+    "duracion_ms": 420
+  },
+  {
+    "palabra": "la",
+    "inicio_ms": 6560,
+    "duracion_ms": 120
+  },
+  {
+    "palabra": "respiración",
+    "inicio_ms": 6680,
+    "duracion_ms": 640
+  },
+  {
+    "palabra": "del",
+    "inicio_ms": 7320,
+    "duracion_ms": 160
+  },
+  {
+    "palabra": "lugar",
+    "inicio_ms": 7480,
+    "duracion_ms": 360
+  },
+  {
+    "palabra": "hace",
+    "inicio_ms": 7840,
+    "duracion_ms": 380
+  },
+  {
+    "palabra": "mucho",
+    "inicio_ms": 8220,
+    "duracion_ms": 340
+  },
+  {
+    "palabra": "tiempo",
+    "inicio_ms": 8560,
+    "duracion_ms": 420
+  }
+]

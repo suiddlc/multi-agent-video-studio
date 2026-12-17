@@ -1,0 +1,50 @@
+{
+ "proyecto_id": "re4_forastero",
+ "titulo": "Resident Evil 4: ¡Un forastero!",
+ "voz": "elevenlabs:JBFqnCBsd6RMkjVDRZzb (eleven_multilingual_v2)",
+ "escenas": [
+  {
+   "numero": 1,
+   "archivo": "escena_01.mp3",
+   "words": "escena_01_words.json",
+   "duracion_ms": 8613,
+   "palabras": 20
+  },
+  {
+   "numero": 2,
+   "archivo": "escena_02.mp3",
+   "words": "escena_02_words.json",
+   "duracion_ms": 8671,
+   "palabras": 21
+  },
+  {
+   "numero": 3,
+   "archivo": "escena_03.mp3",
+   "words": "escena_03_words.json",
+   "duracion_ms": 13965,
+   "palabras": 29
+  },
+  {
+   "numero": 4,
+   "archivo": "escena_04.mp3",
+   "words": "escena_04_words.json",
+   "duracion_ms": 9228,
+   "palabras": 22
+  },
+  {
+   "numero": 5,
+   "archivo": "escena_05.mp3",
+   "words": "escena_05_words.json",
+   "duracion_ms": 14459,
+   "palabras": 33
+  },
+  {
+   "numero": 6,
+   "archivo": "escena_06.mp3",
+   "words": "escena_06_words.json",
+   "duracion_ms": 6709,
+   "palabras": 12
+  }
+ ],
+ "duracion_total_ms": 61514
+}

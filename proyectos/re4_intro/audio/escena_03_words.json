@@ -1,0 +1,112 @@
+[
+  {
+    "palabra": "La",
+    "inicio_ms": 0,
+    "duracion_ms": 90
+  },
+  {
+    "palabra": "pista",
+    "inicio_ms": 90,
+    "duracion_ms": 300
+  },
+  {
+    "palabra": "lleva",
+    "inicio_ms": 390,
+    "duracion_ms": 400
+  },
+  {
+    "palabra": "a",
+    "inicio_ms": 790,
+    "duracion_ms": 320
+  },
+  {
+    "palabra": "un",
+    "inicio_ms": 1110,
+    "duracion_ms": 100
+  },
+  {
+    "palabra": "rincón",
+    "inicio_ms": 1210,
+    "duracion_ms": 420
+  },
+  {
+    "palabra": "perdido",
+    "inicio_ms": 1630,
+    "duracion_ms": 480
+  },
+  {
+    "palabra": "de",
+    "inicio_ms": 2110,
+    "duracion_ms": 90
+  },
+  {
+    "palabra": "España.",
+    "inicio_ms": 2200,
+    "duracion_ms": 250
+  },
+  {
+    "palabra": "Una",
+    "inicio_ms": 3187,
+    "duracion_ms": 190
+  },
+  {
+    "palabra": "carretera",
+    "inicio_ms": 3377,
+    "duracion_ms": 620
+  },
+  {
+    "palabra": "apartada.",
+    "inicio_ms": 3997,
+    "duracion_ms": 620
+  },
+  {
+    "palabra": "Un",
+    "inicio_ms": 5105,
+    "duracion_ms": 130
+  },
+  {
+    "palabra": "bosque",
+    "inicio_ms": 5235,
+    "duracion_ms": 540
+  },
+  {
+    "palabra": "tragado",
+    "inicio_ms": 5775,
+    "duracion_ms": 480
+  },
+  {
+    "palabra": "por",
+    "inicio_ms": 6255,
+    "duracion_ms": 160
+  },
+  {
+    "palabra": "la",
+    "inicio_ms": 6415,
+    "duracion_ms": 140
+  },
+  {
+    "palabra": "niebla.",
+    "inicio_ms": 6555,
+    "duracion_ms": 360
+  },
+  {
+    "palabra": "Ni",
+    "inicio_ms": 7553,
+    "duracion_ms": 170
+  },
+  {
+    "palabra": "un",
+    "inicio_ms": 7723,
+    "duracion_ms": 180
+  },
+  {
+    "palabra": "solo",
+    "inicio_ms": 7903,
+    "duracion_ms": 300
+  },
+  {
+    "palabra": "pájaro.",
+    "inicio_ms": 8203,
+    "duracion_ms": 600
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "voice_id": "pNInz6obpgDQGcFmaJgB",
+  "modelo": "eleven_multilingual_v2",
+  "ajustes": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.58,
+    "speed": 1.08,
+    "use_speaker_boost": true
+  },
+  "formato_api": "mp3_44100_128",
+  "cache": "audio/tomas/e6f063bf738095c1.mp3",
+  "factor_atempo": 1.1228,
+  "duracion_s": 54.914,
+  "palabras": 135,
+  "escenas": [
+    {
+      "id": "e1",
+      "texto": "Imagina dominar un juego hasta la perfección... y terminar odiando cada una de sus piezas.",
+      "inicio_ms": 300,
+      "fin_ms": 6411
+    },
+    {
+      "id": "e2",
+      "texto": "En un pequeño cuarto de Brooklyn, Bobby Fischer aprendió ajedrez a los seis años leyendo solo un folleto barato. A los quince ya era el gran maestro más joven del planeta.",
+      "inicio_ms": 7076,
+      "fin_ms": 16917
+    },
+    {
+      "id": "e3",
+      "texto": "En mil novecientos setenta y dos viajó a Islandia para enfrentar a Boris Spassky y a toda la escuela soviética. Aplastó a sus rivales y rompió veinticuatro años de dominio.",
+      "inicio_ms": 17583,
+      "fin_ms": 28799
+    },
+    {
+      "id": "e4",
+      "texto": "Pero en la cima absoluta, la paranoia lo devoró. Renunció a su corona, rechazó millones y desapareció del mundo.",
+      "inicio_ms": 29464,
+      "fin_ms": 36920
+    },
+    {
+      "id": "e5",
+      "texto": "Perseguido por órdenes de arresto y aislado de todos, volvió al único lugar donde alguna vez fue feliz: la fría Islandia.",
+      "inicio_ms": 37586,
+      "fin_ms": 46199
+    },
+    {
+      "id": "e6",
+      "texto": "Allí murió solo a los sesenta y cuatro años... exactamente uno por cada casilla del tablero que terminó odiando.",
+      "inicio_ms": 46865,
+      "fin_ms": 53811
+    }
+  ],
+  "narracion": "audio/narracion.wav",
+  "props": "remotion_studio/props_bobby_fischer.json"
+}

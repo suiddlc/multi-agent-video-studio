@@ -1,0 +1,831 @@
+{
+ "durationInFrames": 1846,
+ "audio": "proyectos/re4_forastero/narracion.wav",
+ "marcas": {
+  "nadie": {
+   "inicioMs": 0,
+   "finMs": 3390
+  },
+  "grita": {
+   "inicioMs": 3840,
+   "finMs": 8091
+  },
+  "plaza": {
+   "inicioMs": 8591,
+   "finMs": 12426
+  },
+  "casas": {
+   "inicioMs": 12676,
+   "finMs": 16790
+  },
+  "puertas": {
+   "inicioMs": 17240,
+   "finMs": 21354
+  },
+  "salen": {
+   "inicioMs": 21604,
+   "finMs": 25903
+  },
+  "cerco": {
+   "inicioMs": 26204,
+   "finMs": 30733
+  },
+  "casa": {
+   "inicioMs": 31183,
+   "finMs": 35437
+  },
+  "golpean": {
+   "inicioMs": 35686,
+   "finMs": 39940
+  },
+  "sierra": {
+   "inicioMs": 40390,
+   "finMs": 44923
+  },
+  "campana": {
+   "inicioMs": 45373,
+   "finMs": 49531
+  },
+  "marchan": {
+   "inicioMs": 49981,
+   "finMs": 54327
+  },
+  "cierre": {
+   "inicioMs": 54827,
+   "finMs": 57521
+  },
+  "probando": {
+   "inicioMs": 58020,
+   "finMs": 60714
+  }
+ },
+ "bloques": [
+  [
+   {
+    "texto": "Entras",
+    "inicioMs": 0,
+    "finMs": 383
+   },
+   {
+    "texto": "a",
+    "inicioMs": 453,
+    "finMs": 543
+   },
+   {
+    "texto": "un",
+    "inicioMs": 543,
+    "finMs": 633
+   }
+  ],
+  [
+   {
+    "texto": "pueblo",
+    "inicioMs": 650,
+    "finMs": 1219
+   },
+   {
+    "texto": "donde",
+    "inicioMs": 1393,
+    "finMs": 1660
+   },
+   {
+    "texto": "nadie",
+    "inicioMs": 1707,
+    "finMs": 1974
+   }
+  ],
+  [
+   {
+    "texto": "te",
+    "inicioMs": 2020,
+    "finMs": 2110
+   },
+   {
+    "texto": "dirige",
+    "inicioMs": 2148,
+    "finMs": 2496
+   },
+   {
+    "texto": "la",
+    "inicioMs": 2531,
+    "finMs": 2621
+   },
+   {
+    "texto": "palabra.",
+    "inicioMs": 2647,
+    "finMs": 3390
+   }
+  ],
+  [
+   {
+    "texto": "Hasta",
+    "inicioMs": 3840,
+    "finMs": 4107
+   },
+   {
+    "texto": "que",
+    "inicioMs": 4165,
+    "finMs": 4258
+   },
+   {
+    "texto": "uno",
+    "inicioMs": 4328,
+    "finMs": 4490
+   }
+  ],
+  [
+   {
+    "texto": "te",
+    "inicioMs": 4537,
+    "finMs": 4627
+   },
+   {
+    "texto": "señala",
+    "inicioMs": 4653,
+    "finMs": 5164
+   },
+   {
+    "texto": "y",
+    "inicioMs": 5222,
+    "finMs": 5312
+   },
+   {
+    "texto": "grita:",
+    "inicioMs": 5349,
+    "finMs": 6069
+   }
+  ],
+  [
+   {
+    "texto": "¡Un",
+    "inicioMs": 6419,
+    "finMs": 6570
+   },
+   {
+    "texto": "forastero!",
+    "inicioMs": 6616,
+    "finMs": 7162
+   },
+   {
+    "texto": "¡Agárrenlo!",
+    "inicioMs": 7185,
+    "finMs": 8091
+   }
+  ],
+  [
+   {
+    "texto": "Cruzas",
+    "inicioMs": 8591,
+    "finMs": 9044
+   },
+   {
+    "texto": "la",
+    "inicioMs": 9113,
+    "finMs": 9203
+   },
+   {
+    "texto": "plaza",
+    "inicioMs": 9230,
+    "finMs": 9648
+   }
+  ],
+  [
+   {
+    "texto": "con",
+    "inicioMs": 9682,
+    "finMs": 9822
+   },
+   {
+    "texto": "tu",
+    "inicioMs": 9868,
+    "finMs": 9958
+   },
+   {
+    "texto": "chaqueta",
+    "inicioMs": 10019,
+    "finMs": 10391
+   },
+   {
+    "texto": "marrón,",
+    "inicioMs": 10437,
+    "finMs": 10820
+   }
+  ],
+  [
+   {
+    "texto": "sin",
+    "inicioMs": 11265,
+    "finMs": 11486
+   },
+   {
+    "texto": "hacer",
+    "inicioMs": 11520,
+    "finMs": 11729
+   },
+   {
+    "texto": "ruido.",
+    "inicioMs": 11764,
+    "finMs": 12426
+   }
+  ],
+  [
+   {
+    "texto": "Casas",
+    "inicioMs": 12676,
+    "finMs": 13106
+   },
+   {
+    "texto": "de",
+    "inicioMs": 13152,
+    "finMs": 13242
+   },
+   {
+    "texto": "madera,",
+    "inicioMs": 13256,
+    "finMs": 13733
+   }
+  ],
+  [
+   {
+    "texto": "un",
+    "inicioMs": 13849,
+    "finMs": 13976
+   },
+   {
+    "texto": "auto",
+    "inicioMs": 14034,
+    "finMs": 14278
+   },
+   {
+    "texto": "oxidado",
+    "inicioMs": 14301,
+    "finMs": 15230
+   },
+   {
+    "texto": "y",
+    "inicioMs": 15350,
+    "finMs": 15443
+   }
+  ],
+  [
+   {
+    "texto": "ni",
+    "inicioMs": 15524,
+    "finMs": 15617
+   },
+   {
+    "texto": "una",
+    "inicioMs": 15698,
+    "finMs": 15872
+   },
+   {
+    "texto": "sola",
+    "inicioMs": 15930,
+    "finMs": 16151
+   },
+   {
+    "texto": "voz.",
+    "inicioMs": 16198,
+    "finMs": 16790
+   }
+  ],
+  [
+   {
+    "texto": "De",
+    "inicioMs": 17240,
+    "finMs": 17391
+   },
+   {
+    "texto": "golpe,",
+    "inicioMs": 17437,
+    "finMs": 17832
+   }
+  ],
+  [
+   {
+    "texto": "el",
+    "inicioMs": 17879,
+    "finMs": 17995
+   },
+   {
+    "texto": "silencio",
+    "inicioMs": 18053,
+    "finMs": 18471
+   },
+   {
+    "texto": "se",
+    "inicioMs": 18517,
+    "finMs": 18607
+   }
+  ],
+  [
+   {
+    "texto": "rompe",
+    "inicioMs": 18656,
+    "finMs": 19063
+   },
+   {
+    "texto": "y",
+    "inicioMs": 19496,
+    "finMs": 19589
+   },
+   {
+    "texto": "se",
+    "inicioMs": 19659,
+    "finMs": 19749
+   }
+  ],
+  [
+   {
+    "texto": "abren",
+    "inicioMs": 19798,
+    "finMs": 20018
+   },
+   {
+    "texto": "todas",
+    "inicioMs": 20076,
+    "finMs": 20320
+   },
+   {
+    "texto": "las",
+    "inicioMs": 20378,
+    "finMs": 20483
+   },
+   {
+    "texto": "puertas.",
+    "inicioMs": 20541,
+    "finMs": 21354
+   }
+  ],
+  [
+   {
+    "texto": "Salen",
+    "inicioMs": 21604,
+    "finMs": 21987
+   },
+   {
+    "texto": "decenas",
+    "inicioMs": 22045,
+    "finMs": 22452
+   },
+   {
+    "texto": "de",
+    "inicioMs": 22498,
+    "finMs": 22588
+   }
+  ],
+  [
+   {
+    "texto": "aldeanos",
+    "inicioMs": 22602,
+    "finMs": 23554
+   },
+   {
+    "texto": "con",
+    "inicioMs": 23674,
+    "finMs": 23895
+   },
+   {
+    "texto": "horcas,",
+    "inicioMs": 23941,
+    "finMs": 24382
+   }
+  ],
+  [
+   {
+    "texto": "antorchas",
+    "inicioMs": 24429,
+    "finMs": 25044
+   },
+   {
+    "texto": "y",
+    "inicioMs": 25114,
+    "finMs": 25204
+   },
+   {
+    "texto": "hachas.",
+    "inicioMs": 25207,
+    "finMs": 25903
+   }
+  ],
+  [
+   {
+    "texto": "En",
+    "inicioMs": 26204,
+    "finMs": 26332
+   },
+   {
+    "texto": "segundos",
+    "inicioMs": 26390,
+    "finMs": 26935
+   }
+  ],
+  [
+   {
+    "texto": "cierran",
+    "inicioMs": 26993,
+    "finMs": 27377
+   },
+   {
+    "texto": "cada",
+    "inicioMs": 27423,
+    "finMs": 27620
+   },
+   {
+    "texto": "salida.",
+    "inicioMs": 27667,
+    "finMs": 28433
+   }
+  ],
+  [
+   {
+    "texto": "Estás",
+    "inicioMs": 28783,
+    "finMs": 29120
+   },
+   {
+    "texto": "completamente",
+    "inicioMs": 29178,
+    "finMs": 29851
+   },
+   {
+    "texto": "rodeado.",
+    "inicioMs": 29909,
+    "finMs": 30733
+   }
+  ],
+  [
+   {
+    "texto": "Te",
+    "inicioMs": 31183,
+    "finMs": 31334
+   },
+   {
+    "texto": "atrincheras",
+    "inicioMs": 31380,
+    "finMs": 31996
+   },
+   {
+    "texto": "en",
+    "inicioMs": 32054,
+    "finMs": 32144
+   },
+   {
+    "texto": "una",
+    "inicioMs": 32170,
+    "finMs": 32298
+   }
+  ],
+  [
+   {
+    "texto": "casa",
+    "inicioMs": 32356,
+    "finMs": 32599
+   },
+   {
+    "texto": "de",
+    "inicioMs": 32657,
+    "finMs": 32747
+   },
+   {
+    "texto": "dos",
+    "inicioMs": 32774,
+    "finMs": 32948
+   },
+   {
+    "texto": "pisos",
+    "inicioMs": 33017,
+    "finMs": 33784
+   }
+  ],
+  [
+   {
+    "texto": "y",
+    "inicioMs": 33904,
+    "finMs": 33997
+   },
+   {
+    "texto": "bloqueas",
+    "inicioMs": 34043,
+    "finMs": 34473
+   },
+   {
+    "texto": "la",
+    "inicioMs": 34543,
+    "finMs": 34633
+   },
+   {
+    "texto": "puerta.",
+    "inicioMs": 34659,
+    "finMs": 35437
+   }
+  ],
+  [
+   {
+    "texto": "Pero",
+    "inicioMs": 35686,
+    "finMs": 35953
+   },
+   {
+    "texto": "ellos",
+    "inicioMs": 35988,
+    "finMs": 36232
+   },
+   {
+    "texto": "golpean,",
+    "inicioMs": 36278,
+    "finMs": 36801
+   }
+  ],
+  [
+   {
+    "texto": "rompen",
+    "inicioMs": 36893,
+    "finMs": 37230
+   },
+   {
+    "texto": "las",
+    "inicioMs": 37277,
+    "finMs": 37381
+   },
+   {
+    "texto": "ventanas",
+    "inicioMs": 37427,
+    "finMs": 37950
+   }
+  ],
+  [
+   {
+    "texto": "y",
+    "inicioMs": 38407,
+    "finMs": 38500
+   },
+   {
+    "texto": "trepan",
+    "inicioMs": 38558,
+    "finMs": 38883
+   },
+   {
+    "texto": "hasta",
+    "inicioMs": 38918,
+    "finMs": 39138
+   },
+   {
+    "texto": "arriba.",
+    "inicioMs": 39162,
+    "finMs": 39940
+   }
+  ],
+  [
+   {
+    "texto": "Y",
+    "inicioMs": 40390,
+    "finMs": 40494
+   },
+   {
+    "texto": "entonces",
+    "inicioMs": 40553,
+    "finMs": 40936
+   },
+   {
+    "texto": "escuchas",
+    "inicioMs": 41005,
+    "finMs": 41667
+   },
+   {
+    "texto": "lo",
+    "inicioMs": 41841,
+    "finMs": 41946
+   }
+  ],
+  [
+   {
+    "texto": "que",
+    "inicioMs": 41981,
+    "finMs": 42071
+   },
+   {
+    "texto": "nadie",
+    "inicioMs": 42097,
+    "finMs": 42340
+   },
+   {
+    "texto": "quiere",
+    "inicioMs": 42387,
+    "finMs": 42596
+   },
+   {
+    "texto": "oír:",
+    "inicioMs": 42642,
+    "finMs": 43176
+   }
+  ],
+  [
+   {
+    "texto": "una",
+    "inicioMs": 43576,
+    "finMs": 43797
+   },
+   {
+    "texto": "motosierra.",
+    "inicioMs": 43843,
+    "finMs": 44923
+   }
+  ],
+  [
+   {
+    "texto": "Hasta",
+    "inicioMs": 45373,
+    "finMs": 45652
+   },
+   {
+    "texto": "que",
+    "inicioMs": 45698,
+    "finMs": 45788
+   },
+   {
+    "texto": "suena",
+    "inicioMs": 45826,
+    "finMs": 46104
+   },
+   {
+    "texto": "la",
+    "inicioMs": 46151,
+    "finMs": 46241
+   }
+  ],
+  [
+   {
+    "texto": "campana",
+    "inicioMs": 46255,
+    "finMs": 46662
+   },
+   {
+    "texto": "de",
+    "inicioMs": 46708,
+    "finMs": 46798
+   },
+   {
+    "texto": "la",
+    "inicioMs": 46813,
+    "finMs": 46903
+   },
+   {
+    "texto": "iglesia",
+    "inicioMs": 46903,
+    "finMs": 47741
+   }
+  ],
+  [
+   {
+    "texto": "y",
+    "inicioMs": 48091,
+    "finMs": 48195
+   },
+   {
+    "texto": "todo",
+    "inicioMs": 48265,
+    "finMs": 48509
+   },
+   {
+    "texto": "se",
+    "inicioMs": 48567,
+    "finMs": 48657
+   },
+   {
+    "texto": "detiene.",
+    "inicioMs": 48695,
+    "finMs": 49531
+   }
+  ],
+  [
+   {
+    "texto": "Bajan",
+    "inicioMs": 49981,
+    "finMs": 50353
+   },
+   {
+    "texto": "las",
+    "inicioMs": 50411,
+    "finMs": 50538
+   },
+   {
+    "texto": "armas,",
+    "inicioMs": 50596,
+    "finMs": 51003
+   }
+  ],
+  [
+   {
+    "texto": "dan",
+    "inicioMs": 51038,
+    "finMs": 51200
+   },
+   {
+    "texto": "media",
+    "inicioMs": 51270,
+    "finMs": 51548
+   },
+   {
+    "texto": "vuelta",
+    "inicioMs": 51583,
+    "finMs": 52001
+   },
+   {
+    "texto": "y",
+    "inicioMs": 52469,
+    "finMs": 52559
+   }
+  ],
+  [
+   {
+    "texto": "se",
+    "inicioMs": 52620,
+    "finMs": 52713
+   },
+   {
+    "texto": "marchan",
+    "inicioMs": 52771,
+    "finMs": 53212
+   },
+   {
+    "texto": "en",
+    "inicioMs": 53247,
+    "finMs": 53340
+   },
+   {
+    "texto": "silencio.",
+    "inicioMs": 53398,
+    "finMs": 54327
+   }
+  ],
+  [
+   {
+    "texto": "No",
+    "inicioMs": 54827,
+    "finMs": 55001
+   },
+   {
+    "texto": "querían",
+    "inicioMs": 55059,
+    "finMs": 55744
+   }
+  ],
+  [
+   {
+    "texto": "matarte",
+    "inicioMs": 55895,
+    "finMs": 56360
+   },
+   {
+    "texto": "por",
+    "inicioMs": 56406,
+    "finMs": 56522
+   },
+   {
+    "texto": "accidente.",
+    "inicioMs": 56557,
+    "finMs": 57521
+   }
+  ],
+  [
+   {
+    "texto": "Te",
+    "inicioMs": 58020,
+    "finMs": 58183
+   },
+   {
+    "texto": "estaban",
+    "inicioMs": 58217,
+    "finMs": 58542
+   },
+   {
+    "texto": "probando",
+    "inicioMs": 58589,
+    "finMs": 59111
+   }
+  ],
+  [
+   {
+    "texto": "desde",
+    "inicioMs": 59158,
+    "finMs": 59390
+   },
+   {
+    "texto": "el",
+    "inicioMs": 59425,
+    "finMs": 59515
+   },
+   {
+    "texto": "primer",
+    "inicioMs": 59541,
+    "finMs": 59831
+   },
+   {
+    "texto": "segundo.",
+    "inicioMs": 59889,
+    "finMs": 60714
+   }
+  ]
+ ]
+}
