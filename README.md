@@ -1,6 +1,6 @@
 # multi-agent-video-studio
 
-A multi-agent production studio that turns a topic into a finished vertical video (1080x1920, 30 fps): research, script, narration, 2.5D animation in Remotion, audio mixing, and an automated quality gate. It is built on a set of narrow sub-agents and small, single-purpose Python workers, with a TypeScript/React renderer.
+A multi-agent production studio that turns a topic into a finished vertical video (1080x1920, 30 fps): research, script, narration, 2.5D animation in Remotion, audio mixing, and an automated quality gate. It is built on **Claude Code** sub-agents and a set of small, single-purpose Python workers, with a TypeScript/React renderer.
 
 Created and maintained by [suiddlc](https://github.com/suiddlc).
 
@@ -28,7 +28,7 @@ Created and maintained by [suiddlc](https://github.com/suiddlc).
 
 The studio is split into two layers:
 
-1. **Orchestration layer:** sub-agents defined in `.claude/agents/`. Each agent has a narrow role, its own tools and a model chosen for the task. The main session coordinates the loop and counts revision rounds.
+1. **Orchestration layer (Claude Code):** sub-agents defined in `.claude/agents/`. Each agent has a narrow role, its own tools and a model chosen for the task. The main session coordinates the loop and counts revision rounds.
 2. **Production layer (local tooling):** numbered Python workers (`02_arte.py` … `05_auditoria.py`) that move a project through explicit states, plus a Remotion project (`remotion_studio/`) that renders the final composition.
 
 Each episode lives in its own folder under `proyectos/{id}/` with `assets/`, `audio/` and `render/` subfolders. Projects advance through the states:
