@@ -1,0 +1,760 @@
+{
+  "durationInFrames": 1558,
+  "audio": "proyectos/nikola_tesla/mezcla.wav",
+  "marcas": {
+    "e1": {
+      "inicioMs": 300,
+      "finMs": 6322
+    },
+    "e2": {
+      "inicioMs": 6997,
+      "finMs": 15849
+    },
+    "e3": {
+      "inicioMs": 16524,
+      "finMs": 27202
+    },
+    "e4": {
+      "inicioMs": 27877,
+      "finMs": 37067
+    },
+    "e5": {
+      "inicioMs": 37742,
+      "finMs": 44134
+    },
+    "e6": {
+      "inicioMs": 44809,
+      "finMs": 50804
+    }
+  },
+  "bloques": [
+    [
+      {
+        "texto": "Horas",
+        "inicioMs": 300,
+        "finMs": 534
+      },
+      {
+        "texto": "después",
+        "inicioMs": 568,
+        "finMs": 835
+      }
+    ],
+    [
+      {
+        "texto": "de",
+        "inicioMs": 869,
+        "finMs": 924
+      },
+      {
+        "texto": "morir",
+        "inicioMs": 958,
+        "finMs": 1270
+      },
+      {
+        "texto": "en",
+        "inicioMs": 1348,
+        "finMs": 1482
+      },
+      {
+        "texto": "este",
+        "inicioMs": 1527,
+        "finMs": 1683
+      }
+    ],
+    [
+      {
+        "texto": "cuarto",
+        "inicioMs": 1716,
+        "finMs": 1950
+      },
+      {
+        "texto": "de",
+        "inicioMs": 1984,
+        "finMs": 2040
+      },
+      {
+        "texto": "hotel,",
+        "inicioMs": 2062,
+        "finMs": 2508
+      }
+    ],
+    [
+      {
+        "texto": "el",
+        "inicioMs": 2775,
+        "finMs": 2865
+      },
+      {
+        "texto": "gobierno",
+        "inicioMs": 2910,
+        "finMs": 3200
+      }
+    ],
+    [
+      {
+        "texto": "de",
+        "inicioMs": 3233,
+        "finMs": 3300
+      },
+      {
+        "texto": "Estados",
+        "inicioMs": 3333,
+        "finMs": 3646
+      },
+      {
+        "texto": "Unidos",
+        "inicioMs": 3713,
+        "finMs": 4069
+      },
+      {
+        "texto": "confiscó",
+        "inicioMs": 4337,
+        "finMs": 4884
+      }
+    ],
+    [
+      {
+        "texto": "todos",
+        "inicioMs": 5029,
+        "finMs": 5419
+      },
+      {
+        "texto": "sus",
+        "inicioMs": 5453,
+        "finMs": 5608
+      },
+      {
+        "texto": "secretos.",
+        "inicioMs": 5631,
+        "finMs": 6322
+      }
+    ],
+    [
+      {
+        "texto": "Nikola",
+        "inicioMs": 6997,
+        "finMs": 7298
+      },
+      {
+        "texto": "Tesla",
+        "inicioMs": 7343,
+        "finMs": 7688
+      },
+      {
+        "texto": "estuvo",
+        "inicioMs": 7923,
+        "finMs": 8269
+      }
+    ],
+    [
+      {
+        "texto": "a",
+        "inicioMs": 8313,
+        "finMs": 8346
+      },
+      {
+        "texto": "punto",
+        "inicioMs": 8368,
+        "finMs": 8726
+      }
+    ],
+    [
+      {
+        "texto": "de",
+        "inicioMs": 8871,
+        "finMs": 8959
+      },
+      {
+        "texto": "darle",
+        "inicioMs": 9004,
+        "finMs": 9249
+      },
+      {
+        "texto": "energía",
+        "inicioMs": 9283,
+        "finMs": 9762
+      },
+      {
+        "texto": "inalámbrica",
+        "inicioMs": 9807,
+        "finMs": 10298
+      },
+      {
+        "texto": "gratuita",
+        "inicioMs": 10331,
+        "finMs": 10766
+      }
+    ],
+    [
+      {
+        "texto": "al",
+        "inicioMs": 10800,
+        "finMs": 10867
+      },
+      {
+        "texto": "planeta",
+        "inicioMs": 10923,
+        "finMs": 11223
+      },
+      {
+        "texto": "entero",
+        "inicioMs": 11257,
+        "finMs": 11625
+      }
+    ],
+    [
+      {
+        "texto": "con",
+        "inicioMs": 11893,
+        "finMs": 12026
+      },
+      {
+        "texto": "la",
+        "inicioMs": 12071,
+        "finMs": 12138
+      },
+      {
+        "texto": "torre",
+        "inicioMs": 12193,
+        "finMs": 12439
+      },
+      {
+        "texto": "Wardenclyffe...",
+        "inicioMs": 12539,
+        "finMs": 13209
+      }
+    ],
+    [
+      {
+        "texto": "hasta",
+        "inicioMs": 13474,
+        "finMs": 13664
+      },
+      {
+        "texto": "que",
+        "inicioMs": 13697,
+        "finMs": 13764
+      },
+      {
+        "texto": "le",
+        "inicioMs": 13797,
+        "finMs": 13853
+      }
+    ],
+    [
+      {
+        "texto": "cortaron",
+        "inicioMs": 13887,
+        "finMs": 14187
+      },
+      {
+        "texto": "los",
+        "inicioMs": 14221,
+        "finMs": 14332
+      },
+      {
+        "texto": "fondos",
+        "inicioMs": 14378,
+        "finMs": 14734
+      }
+    ],
+    [
+      {
+        "texto": "y",
+        "inicioMs": 14935,
+        "finMs": 14990
+      },
+      {
+        "texto": "la",
+        "inicioMs": 15058,
+        "finMs": 15125
+      },
+      {
+        "texto": "derribaron.",
+        "inicioMs": 15158,
+        "finMs": 15849
+      }
+    ],
+    [
+      {
+        "texto": "Arruinado",
+        "inicioMs": 16524,
+        "finMs": 17159
+      },
+      {
+        "texto": "y",
+        "inicioMs": 17424,
+        "finMs": 17525
+      },
+      {
+        "texto": "solo",
+        "inicioMs": 17648,
+        "finMs": 17938
+      }
+    ],
+    [
+      {
+        "texto": "en",
+        "inicioMs": 17970,
+        "finMs": 18026
+      },
+      {
+        "texto": "la",
+        "inicioMs": 18060,
+        "finMs": 18105
+      },
+      {
+        "texto": "habitación",
+        "inicioMs": 18127,
+        "finMs": 18596
+      }
+    ],
+    [
+      {
+        "texto": "treinta",
+        "inicioMs": 18628,
+        "finMs": 18852
+      },
+      {
+        "texto": "y",
+        "inicioMs": 18885,
+        "finMs": 18908
+      },
+      {
+        "texto": "tres",
+        "inicioMs": 18941,
+        "finMs": 19075
+      },
+      {
+        "texto": "veintisiete",
+        "inicioMs": 19109,
+        "finMs": 19599
+      }
+    ],
+    [
+      {
+        "texto": "del",
+        "inicioMs": 19644,
+        "finMs": 19755
+      },
+      {
+        "texto": "Hotel",
+        "inicioMs": 19789,
+        "finMs": 19978
+      },
+      {
+        "texto": "New",
+        "inicioMs": 20034,
+        "finMs": 20123
+      },
+      {
+        "texto": "Yorker,",
+        "inicioMs": 20168,
+        "finMs": 20681
+      }
+    ],
+    [
+      {
+        "texto": "cuidaba",
+        "inicioMs": 20946,
+        "finMs": 21302
+      },
+      {
+        "texto": "una",
+        "inicioMs": 21358,
+        "finMs": 21481
+      },
+      {
+        "texto": "paloma",
+        "inicioMs": 21515,
+        "finMs": 21760
+      }
+    ],
+    [
+      {
+        "texto": "blanca",
+        "inicioMs": 21793,
+        "finMs": 22161
+      },
+      {
+        "texto": "mientras",
+        "inicioMs": 22429,
+        "finMs": 22730
+      },
+      {
+        "texto": "escribía",
+        "inicioMs": 22786,
+        "finMs": 23210
+      },
+      {
+        "texto": "fórmulas",
+        "inicioMs": 23276,
+        "finMs": 23834
+      }
+    ],
+    [
+      {
+        "texto": "sobre",
+        "inicioMs": 24035,
+        "finMs": 24347
+      },
+      {
+        "texto": "un",
+        "inicioMs": 24403,
+        "finMs": 24492
+      },
+      {
+        "texto": "arma",
+        "inicioMs": 24526,
+        "finMs": 24827
+      }
+    ],
+    [
+      {
+        "texto": "capaz",
+        "inicioMs": 25005,
+        "finMs": 25441
+      },
+      {
+        "texto": "de",
+        "inicioMs": 25585,
+        "finMs": 25685
+      },
+      {
+        "texto": "detener",
+        "inicioMs": 25741,
+        "finMs": 26154
+      },
+      {
+        "texto": "ejércitos.",
+        "inicioMs": 26254,
+        "finMs": 27202
+      }
+    ],
+    [
+      {
+        "texto": "En",
+        "inicioMs": 27877,
+        "finMs": 28022
+      },
+      {
+        "texto": "enero",
+        "inicioMs": 28067,
+        "finMs": 28379
+      }
+    ],
+    [
+      {
+        "texto": "de",
+        "inicioMs": 28479,
+        "finMs": 28569
+      },
+      {
+        "texto": "mil",
+        "inicioMs": 28614,
+        "finMs": 28736
+      },
+      {
+        "texto": "novecientos",
+        "inicioMs": 28769,
+        "finMs": 29250
+      }
+    ],
+    [
+      {
+        "texto": "cuarenta",
+        "inicioMs": 29294,
+        "finMs": 29595
+      },
+      {
+        "texto": "y",
+        "inicioMs": 29628,
+        "finMs": 29650
+      },
+      {
+        "texto": "tres",
+        "inicioMs": 29684,
+        "finMs": 29930
+      },
+      {
+        "texto": "muere",
+        "inicioMs": 30075,
+        "finMs": 30421
+      },
+      {
+        "texto": "en",
+        "inicioMs": 30465,
+        "finMs": 30543
+      },
+      {
+        "texto": "silencio.",
+        "inicioMs": 30598,
+        "finMs": 31145
+      }
+    ],
+    [
+      {
+        "texto": "De",
+        "inicioMs": 31413,
+        "finMs": 31524
+      },
+      {
+        "texto": "inmediato,",
+        "inicioMs": 31558,
+        "finMs": 32160
+      }
+    ],
+    [
+      {
+        "texto": "agentes",
+        "inicioMs": 32395,
+        "finMs": 32751
+      },
+      {
+        "texto": "federales",
+        "inicioMs": 32785,
+        "finMs": 33276
+      },
+      {
+        "texto": "irrumpen",
+        "inicioMs": 33476,
+        "finMs": 34079
+      }
+    ],
+    [
+      {
+        "texto": "y",
+        "inicioMs": 34145,
+        "finMs": 34178
+      },
+      {
+        "texto": "se",
+        "inicioMs": 34246,
+        "finMs": 34312
+      },
+      {
+        "texto": "llevan",
+        "inicioMs": 34346,
+        "finMs": 34602
+      },
+      {
+        "texto": "ochenta",
+        "inicioMs": 34703,
+        "finMs": 35093
+      },
+      {
+        "texto": "baúles",
+        "inicioMs": 35127,
+        "finMs": 35562
+      }
+    ],
+    [
+      {
+        "texto": "bajo",
+        "inicioMs": 35762,
+        "finMs": 36007
+      },
+      {
+        "texto": "secreto",
+        "inicioMs": 36053,
+        "finMs": 36375
+      },
+      {
+        "texto": "de",
+        "inicioMs": 36420,
+        "finMs": 36476
+      },
+      {
+        "texto": "estado.",
+        "inicioMs": 36520,
+        "finMs": 37067
+      }
+    ],
+    [
+      {
+        "texto": "Años",
+        "inicioMs": 37742,
+        "finMs": 37965
+      },
+      {
+        "texto": "después",
+        "inicioMs": 37998,
+        "finMs": 38366
+      }
+    ],
+    [
+      {
+        "texto": "devolvieron",
+        "inicioMs": 38631,
+        "finMs": 39066
+      },
+      {
+        "texto": "algunas",
+        "inicioMs": 39100,
+        "finMs": 39401
+      },
+      {
+        "texto": "cajas...",
+        "inicioMs": 39446,
+        "finMs": 40014
+      }
+    ],
+    [
+      {
+        "texto": "pero",
+        "inicioMs": 40279,
+        "finMs": 40446
+      },
+      {
+        "texto": "los",
+        "inicioMs": 40480,
+        "finMs": 40569
+      },
+      {
+        "texto": "documentos",
+        "inicioMs": 40602,
+        "finMs": 40993
+      }
+    ],
+    [
+      {
+        "texto": "de",
+        "inicioMs": 41026,
+        "finMs": 41082
+      },
+      {
+        "texto": "su",
+        "inicioMs": 41115,
+        "finMs": 41182
+      },
+      {
+        "texto": "caja",
+        "inicioMs": 41227,
+        "finMs": 41405
+      },
+      {
+        "texto": "fuerte",
+        "inicioMs": 41461,
+        "finMs": 41739
+      },
+      {
+        "texto": "privada",
+        "inicioMs": 41773,
+        "finMs": 42152
+      }
+    ],
+    [
+      {
+        "texto": "desaparecieron",
+        "inicioMs": 42417,
+        "finMs": 43097
+      },
+      {
+        "texto": "sin",
+        "inicioMs": 43197,
+        "finMs": 43409
+      },
+      {
+        "texto": "dejar",
+        "inicioMs": 43443,
+        "finMs": 43632
+      },
+      {
+        "texto": "rastro.",
+        "inicioMs": 43699,
+        "finMs": 44134
+      }
+    ],
+    [
+      {
+        "texto": "Porque",
+        "inicioMs": 44809,
+        "finMs": 45021
+      },
+      {
+        "texto": "para",
+        "inicioMs": 45053,
+        "finMs": 45188
+      },
+      {
+        "texto": "los",
+        "inicioMs": 45222,
+        "finMs": 45333
+      }
+    ],
+    [
+      {
+        "texto": "dueños",
+        "inicioMs": 45366,
+        "finMs": 45589
+      },
+      {
+        "texto": "del",
+        "inicioMs": 45612,
+        "finMs": 45701
+      },
+      {
+        "texto": "mundo,",
+        "inicioMs": 45735,
+        "finMs": 46192
+      }
+    ],
+    [
+      {
+        "texto": "un",
+        "inicioMs": 46457,
+        "finMs": 46557
+      },
+      {
+        "texto": "genio",
+        "inicioMs": 46624,
+        "finMs": 47059
+      },
+      {
+        "texto": "que",
+        "inicioMs": 47327,
+        "finMs": 47438
+      }
+    ],
+    [
+      {
+        "texto": "quería",
+        "inicioMs": 47483,
+        "finMs": 47706
+      },
+      {
+        "texto": "regalar",
+        "inicioMs": 47739,
+        "finMs": 48029
+      },
+      {
+        "texto": "la",
+        "inicioMs": 48063,
+        "finMs": 48130
+      },
+      {
+        "texto": "energía...",
+        "inicioMs": 48164,
+        "finMs": 48888
+      }
+    ],
+    [
+      {
+        "texto": "era",
+        "inicioMs": 49153,
+        "finMs": 49287
+      },
+      {
+        "texto": "demasiado",
+        "inicioMs": 49321,
+        "finMs": 49866
+      },
+      {
+        "texto": "peligroso.",
+        "inicioMs": 49900,
+        "finMs": 50804
+      }
+    ]
+  ]
+}

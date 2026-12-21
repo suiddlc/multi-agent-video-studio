@@ -1,0 +1,152 @@
+[
+  {
+    "palabra": "Bajé",
+    "inicio_ms": 0,
+    "duracion_ms": 260
+  },
+  {
+    "palabra": "sin",
+    "inicio_ms": 260,
+    "duracion_ms": 200
+  },
+  {
+    "palabra": "mirar",
+    "inicio_ms": 460,
+    "duracion_ms": 380
+  },
+  {
+    "palabra": "atrás",
+    "inicio_ms": 840,
+    "duracion_ms": 240
+  },
+  {
+    "palabra": "Al",
+    "inicio_ms": 1660,
+    "duracion_ms": 100
+  },
+  {
+    "palabra": "llegar",
+    "inicio_ms": 1760,
+    "duracion_ms": 240
+  },
+  {
+    "palabra": "a",
+    "inicio_ms": 2000,
+    "duracion_ms": 120
+  },
+  {
+    "palabra": "la",
+    "inicio_ms": 2120,
+    "duracion_ms": 100
+  },
+  {
+    "palabra": "puerta",
+    "inicio_ms": 2220,
+    "duracion_ms": 300
+  },
+  {
+    "palabra": "el",
+    "inicio_ms": 2780,
+    "duracion_ms": 40
+  },
+  {
+    "palabra": "cuaderno",
+    "inicio_ms": 2820,
+    "duracion_ms": 520
+  },
+  {
+    "palabra": "ya",
+    "inicio_ms": 3340,
+    "duracion_ms": 140
+  },
+  {
+    "palabra": "no",
+    "inicio_ms": 3480,
+    "duracion_ms": 140
+  },
+  {
+    "palabra": "estaba",
+    "inicio_ms": 3620,
+    "duracion_ms": 300
+  },
+  {
+    "palabra": "en",
+    "inicio_ms": 3920,
+    "duracion_ms": 140
+  },
+  {
+    "palabra": "la",
+    "inicio_ms": 4060,
+    "duracion_ms": 100
+  },
+  {
+    "palabra": "mesa",
+    "inicio_ms": 4160,
+    "duracion_ms": 260
+  },
+  {
+    "palabra": "En",
+    "inicio_ms": 4940,
+    "duracion_ms": 80
+  },
+  {
+    "palabra": "su",
+    "inicio_ms": 5020,
+    "duracion_ms": 160
+  },
+  {
+    "palabra": "lugar",
+    "inicio_ms": 5180,
+    "duracion_ms": 340
+  },
+  {
+    "palabra": "había",
+    "inicio_ms": 5700,
+    "duracion_ms": 160
+  },
+  {
+    "palabra": "una",
+    "inicio_ms": 5860,
+    "duracion_ms": 260
+  },
+  {
+    "palabra": "nueva",
+    "inicio_ms": 6120,
+    "duracion_ms": 200
+  },
+  {
+    "palabra": "línea",
+    "inicio_ms": 6320,
+    "duracion_ms": 360
+  },
+  {
+    "palabra": "escrita",
+    "inicio_ms": 6680,
+    "duracion_ms": 500
+  },
+  {
+    "palabra": "con",
+    "inicio_ms": 7180,
+    "duracion_ms": 180
+  },
+  {
+    "palabra": "mi",
+    "inicio_ms": 7360,
+    "duracion_ms": 180
+  },
+  {
+    "palabra": "letra",
+    "inicio_ms": 7540,
+    "duracion_ms": 340
+  },
+  {
+    "palabra": "Vuelve",
+    "inicio_ms": 8180,
+    "duracion_ms": 260
+  },
+  {
+    "palabra": "mañana",
+    "inicio_ms": 8440,
+    "duracion_ms": 240
+  }
+]

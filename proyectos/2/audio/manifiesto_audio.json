@@ -1,0 +1,51 @@
+{
+  "proyecto_id": 2,
+  "titulo": "Prueba: el faro abandonado",
+  "voz": "em_alex",
+  "generado_en": "2026-12-16T22:35:50+00:00",
+  "escenas": [
+    {
+      "numero": 1,
+      "archivo": "escena_01.mp3",
+      "words": "escena_01_words.json",
+      "duracion_ms": 10433,
+      "palabras": 32
+    },
+    {
+      "numero": 2,
+      "archivo": "escena_02.mp3",
+      "words": "escena_02_words.json",
+      "duracion_ms": 9153,
+      "palabras": 25
+    },
+    {
+      "numero": 3,
+      "archivo": "escena_03.mp3",
+      "words": "escena_03_words.json",
+      "duracion_ms": 8299,
+      "palabras": 25
+    },
+    {
+      "numero": 4,
+      "archivo": "escena_04.mp3",
+      "words": "escena_04_words.json",
+      "duracion_ms": 11030,
+      "palabras": 29
+    },
+    {
+      "numero": 5,
+      "archivo": "escena_05.mp3",
+      "words": "escena_05_words.json",
+      "duracion_ms": 8790,
+      "palabras": 34
+    },
+    {
+      "numero": 6,
+      "archivo": "escena_06.mp3",
+      "words": "escena_06_words.json",
+      "duracion_ms": 9003,
+      "palabras": 30
+    }
+  ],
+  "duracion_total_ms": 56708
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "palabra": "En",
+    "inicio_ms": 0,
+    "duracion_ms": 120
+  },
+  {
+    "palabra": "la",
+    "inicio_ms": 120,
+    "duracion_ms": 80
+  },
+  {
+    "palabra": "cúpula",
+    "inicio_ms": 200,
+    "duracion_ms": 440
+  },
+  {
+    "palabra": "el",
+    "inicio_ms": 840,
+    "duracion_ms": 40
+  },
+  {
+    "palabra": "haz",
+    "inicio_ms": 880,
+    "duracion_ms": 120
+  },
+  {
+    "palabra": "de",
+    "inicio_ms": 1000,
+    "duracion_ms": 120
+  },
+  {
+    "palabra": "luz",
+    "inicio_ms": 1120,
+    "duracion_ms": 120
+  },
+  {
+    "palabra": "giró",
+    "inicio_ms": 1240,
+    "duracion_ms": 340
+  },
+  {
+    "palabra": "una",
+    "inicio_ms": 1580,
+    "duracion_ms": 120
+  },
+  {
+    "palabra": "vez",
+    "inicio_ms": 1700,
+    "duracion_ms": 280
+  },
+  {
+    "palabra": "y",
+    "inicio_ms": 1980,
+    "duracion_ms": 400
+  },
+  {
+    "palabra": "en",
+    "inicio_ms": 2380,
+    "duracion_ms": 80
+  },
+  {
+    "palabra": "ese",
+    "inicio_ms": 2460,
+    "duracion_ms": 180
+  },
+  {
+    "palabra": "instante",
+    "inicio_ms": 2640,
+    "duracion_ms": 500
+  },
+  {
+    "palabra": "vi",
+    "inicio_ms": 3140,
+    "duracion_ms": 180
+  },
+  {
+    "palabra": "una",
+    "inicio_ms": 3320,
+    "duracion_ms": 120
+  },
+  {
+    "palabra": "silueta",
+    "inicio_ms": 3440,
+    "duracion_ms": 460
+  },
+  {
+    "palabra": "de",
+    "inicio_ms": 3900,
+    "duracion_ms": 100
+  },
+  {
+    "palabra": "pie",
+    "inicio_ms": 4000,
+    "duracion_ms": 140
+  },
+  {
+    "palabra": "junto",
+    "inicio_ms": 4140,
+    "duracion_ms": 260
+  },
+  {
+    "palabra": "a",
+    "inicio_ms": 4400,
+    "duracion_ms": 220
+  },
+  {
+    "palabra": "la",
+    "inicio_ms": 4620,
+    "duracion_ms": 80
+  },
+  {
+    "palabra": "barandilla",
+    "inicio_ms": 4700,
+    "duracion_ms": 580
+  },
+  {
+    "palabra": "mirando",
+    "inicio_ms": 5540,
+    "duracion_ms": 360
+  },
+  {
+    "palabra": "hacia",
+    "inicio_ms": 5900,
+    "duracion_ms": 200
+  },
+  {
+    "palabra": "el",
+    "inicio_ms": 6100,
+    "duracion_ms": 200
+  },
+  {
+    "palabra": "mar",
+    "inicio_ms": 6300,
+    "duracion_ms": 220
+  },
+  {
+    "palabra": "Cuando",
+    "inicio_ms": 7020,
+    "duracion_ms": 100
+  },
+  {
+    "palabra": "el",
+    "inicio_ms": 7120,
+    "duracion_ms": 200
+  },
+  {
+    "palabra": "haz",
+    "inicio_ms": 7320,
+    "duracion_ms": 140
+  },
+  {
+    "palabra": "volvió",
+    "inicio_ms": 7460,
+    "duracion_ms": 520
+  },
+  {
+    "palabra": "ya",
+    "inicio_ms": 8060,
+    "duracion_ms": 80
+  },
+  {
+    "palabra": "no",
+    "inicio_ms": 8140,
+    "duracion_ms": 140
+  },
+  {
+    "palabra": "estaba",
+    "inicio_ms": 8280,
+    "duracion_ms": 280
+  }
+]

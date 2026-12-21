@@ -1,0 +1,82 @@
+[
+  {
+    "palabra": "Y",
+    "inicio_ms": 0,
+    "duracion_ms": 90
+  },
+  {
+    "palabra": "al",
+    "inicio_ms": 90,
+    "duracion_ms": 120
+  },
+  {
+    "palabra": "final",
+    "inicio_ms": 210,
+    "duracion_ms": 300
+  },
+  {
+    "palabra": "del",
+    "inicio_ms": 510,
+    "duracion_ms": 220
+  },
+  {
+    "palabra": "camino,",
+    "inicio_ms": 730,
+    "duracion_ms": 500
+  },
+  {
+    "palabra": "un",
+    "inicio_ms": 1450,
+    "duracion_ms": 100
+  },
+  {
+    "palabra": "pueblo.",
+    "inicio_ms": 1550,
+    "duracion_ms": 280
+  },
+  {
+    "palabra": "En",
+    "inicio_ms": 2597,
+    "duracion_ms": 130
+  },
+  {
+    "palabra": "silencio",
+    "inicio_ms": 2727,
+    "duracion_ms": 600
+  },
+  {
+    "palabra": "absoluto.",
+    "inicio_ms": 3327,
+    "duracion_ms": 780
+  },
+  {
+    "palabra": "Sin",
+    "inicio_ms": 4668,
+    "duracion_ms": 270
+  },
+  {
+    "palabra": "niños.",
+    "inicio_ms": 4938,
+    "duracion_ms": 300
+  },
+  {
+    "palabra": "Sin",
+    "inicio_ms": 5803,
+    "duracion_ms": 230
+  },
+  {
+    "palabra": "música.",
+    "inicio_ms": 6033,
+    "duracion_ms": 460
+  },
+  {
+    "palabra": "Sin",
+    "inicio_ms": 6981,
+    "duracion_ms": 250
+  },
+  {
+    "palabra": "saludos.",
+    "inicio_ms": 7231,
+    "duracion_ms": 680
+  }
+]

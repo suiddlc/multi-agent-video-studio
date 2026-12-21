@@ -1,0 +1,787 @@
+{
+  "durationInFrames": 1647,
+  "audio": "proyectos/bobby_fischer/mezcla.wav",
+  "marcas": {
+    "e1": {
+      "inicioMs": 300,
+      "finMs": 6411
+    },
+    "e2": {
+      "inicioMs": 7076,
+      "finMs": 16917
+    },
+    "e3": {
+      "inicioMs": 17583,
+      "finMs": 28799
+    },
+    "e4": {
+      "inicioMs": 29464,
+      "finMs": 36920
+    },
+    "e5": {
+      "inicioMs": 37586,
+      "finMs": 46199
+    },
+    "e6": {
+      "inicioMs": 46865,
+      "finMs": 53811
+    }
+  },
+  "bloques": [
+    [
+      {
+        "texto": "Imagina",
+        "inicioMs": 300,
+        "finMs": 744
+      },
+      {
+        "texto": "dominar",
+        "inicioMs": 786,
+        "finMs": 1220
+      }
+    ],
+    [
+      {
+        "texto": "un",
+        "inicioMs": 1314,
+        "finMs": 1417
+      },
+      {
+        "texto": "juego",
+        "inicioMs": 1458,
+        "finMs": 1799
+      },
+      {
+        "texto": "hasta",
+        "inicioMs": 1830,
+        "finMs": 2016
+      },
+      {
+        "texto": "la",
+        "inicioMs": 2058,
+        "finMs": 2110
+      },
+      {
+        "texto": "perfección...",
+        "inicioMs": 2161,
+        "finMs": 2926
+      }
+    ],
+    [
+      {
+        "texto": "y",
+        "inicioMs": 3102,
+        "finMs": 3175
+      },
+      {
+        "texto": "terminar",
+        "inicioMs": 3268,
+        "finMs": 3929
+      },
+      {
+        "texto": "odiando",
+        "inicioMs": 4074,
+        "finMs": 4840
+      },
+      {
+        "texto": "cada",
+        "inicioMs": 4901,
+        "finMs": 5160
+      }
+    ],
+    [
+      {
+        "texto": "una",
+        "inicioMs": 5253,
+        "finMs": 5459
+      },
+      {
+        "texto": "de",
+        "inicioMs": 5511,
+        "finMs": 5584
+      },
+      {
+        "texto": "sus",
+        "inicioMs": 5615,
+        "finMs": 5749
+      },
+      {
+        "texto": "piezas.",
+        "inicioMs": 5811,
+        "finMs": 6411
+      }
+    ],
+    [
+      {
+        "texto": "En",
+        "inicioMs": 7076,
+        "finMs": 7180
+      },
+      {
+        "texto": "un",
+        "inicioMs": 7242,
+        "finMs": 7294
+      },
+      {
+        "texto": "pequeño",
+        "inicioMs": 7335,
+        "finMs": 7655
+      }
+    ],
+    [
+      {
+        "texto": "cuarto",
+        "inicioMs": 7686,
+        "finMs": 8017
+      },
+      {
+        "texto": "de",
+        "inicioMs": 8059,
+        "finMs": 8110
+      },
+      {
+        "texto": "Brooklyn,",
+        "inicioMs": 8162,
+        "finMs": 8720
+      }
+    ],
+    [
+      {
+        "texto": "Bobby",
+        "inicioMs": 8896,
+        "finMs": 9124
+      },
+      {
+        "texto": "Fischer",
+        "inicioMs": 9176,
+        "finMs": 9517
+      },
+      {
+        "texto": "aprendió",
+        "inicioMs": 9589,
+        "finMs": 10178
+      }
+    ],
+    [
+      {
+        "texto": "ajedrez",
+        "inicioMs": 10230,
+        "finMs": 10623
+      },
+      {
+        "texto": "a",
+        "inicioMs": 10685,
+        "finMs": 10706
+      },
+      {
+        "texto": "los",
+        "inicioMs": 10737,
+        "finMs": 10850
+      }
+    ],
+    [
+      {
+        "texto": "seis",
+        "inicioMs": 10871,
+        "finMs": 11098
+      },
+      {
+        "texto": "años",
+        "inicioMs": 11130,
+        "finMs": 11491
+      },
+      {
+        "texto": "leyendo",
+        "inicioMs": 11585,
+        "finMs": 11937
+      }
+    ],
+    [
+      {
+        "texto": "solo",
+        "inicioMs": 11978,
+        "finMs": 12195
+      },
+      {
+        "texto": "un",
+        "inicioMs": 12256,
+        "finMs": 12319
+      },
+      {
+        "texto": "folleto",
+        "inicioMs": 12381,
+        "finMs": 12733
+      },
+      {
+        "texto": "barato.",
+        "inicioMs": 12774,
+        "finMs": 13239
+      }
+    ],
+    [
+      {
+        "texto": "A",
+        "inicioMs": 13494,
+        "finMs": 13557
+      },
+      {
+        "texto": "los",
+        "inicioMs": 13619,
+        "finMs": 13743
+      },
+      {
+        "texto": "quince",
+        "inicioMs": 13805,
+        "finMs": 14115
+      },
+      {
+        "texto": "ya",
+        "inicioMs": 14187,
+        "finMs": 14333
+      }
+    ],
+    [
+      {
+        "texto": "era",
+        "inicioMs": 14394,
+        "finMs": 14560
+      },
+      {
+        "texto": "el",
+        "inicioMs": 14622,
+        "finMs": 14715
+      },
+      {
+        "texto": "gran",
+        "inicioMs": 14766,
+        "finMs": 14952
+      },
+      {
+        "texto": "maestro",
+        "inicioMs": 15015,
+        "finMs": 15480
+      }
+    ],
+    [
+      {
+        "texto": "más",
+        "inicioMs": 15573,
+        "finMs": 15790
+      },
+      {
+        "texto": "joven",
+        "inicioMs": 15831,
+        "finMs": 16069
+      },
+      {
+        "texto": "del",
+        "inicioMs": 16110,
+        "finMs": 16214
+      },
+      {
+        "texto": "planeta.",
+        "inicioMs": 16255,
+        "finMs": 16917
+      }
+    ],
+    [
+      {
+        "texto": "En",
+        "inicioMs": 17583,
+        "finMs": 17707
+      },
+      {
+        "texto": "mil",
+        "inicioMs": 17758,
+        "finMs": 17955
+      },
+      {
+        "texto": "novecientos",
+        "inicioMs": 18017,
+        "finMs": 18575
+      },
+      {
+        "texto": "setenta",
+        "inicioMs": 18606,
+        "finMs": 19102
+      }
+    ],
+    [
+      {
+        "texto": "y",
+        "inicioMs": 19155,
+        "finMs": 19175
+      },
+      {
+        "texto": "dos",
+        "inicioMs": 19237,
+        "finMs": 19640
+      },
+      {
+        "texto": "viajó",
+        "inicioMs": 19837,
+        "finMs": 20250
+      },
+      {
+        "texto": "a",
+        "inicioMs": 20313,
+        "finMs": 20344
+      }
+    ],
+    [
+      {
+        "texto": "Islandia",
+        "inicioMs": 20405,
+        "finMs": 20943
+      },
+      {
+        "texto": "para",
+        "inicioMs": 20995,
+        "finMs": 21181
+      },
+      {
+        "texto": "enfrentar",
+        "inicioMs": 21233,
+        "finMs": 21780
+      },
+      {
+        "texto": "a",
+        "inicioMs": 21843,
+        "finMs": 21894
+      }
+    ],
+    [
+      {
+        "texto": "Boris",
+        "inicioMs": 21957,
+        "finMs": 22267
+      },
+      {
+        "texto": "Spassky",
+        "inicioMs": 22329,
+        "finMs": 22856
+      },
+      {
+        "texto": "y",
+        "inicioMs": 23001,
+        "finMs": 23063
+      },
+      {
+        "texto": "a",
+        "inicioMs": 23125,
+        "finMs": 23146
+      }
+    ],
+    [
+      {
+        "texto": "toda",
+        "inicioMs": 23238,
+        "finMs": 23518
+      },
+      {
+        "texto": "la",
+        "inicioMs": 23570,
+        "finMs": 23642
+      },
+      {
+        "texto": "escuela",
+        "inicioMs": 23704,
+        "finMs": 24066
+      },
+      {
+        "texto": "soviética.",
+        "inicioMs": 24108,
+        "finMs": 24790
+      }
+    ],
+    [
+      {
+        "texto": "Aplastó",
+        "inicioMs": 25046,
+        "finMs": 25459
+      },
+      {
+        "texto": "a",
+        "inicioMs": 25501,
+        "finMs": 25521
+      },
+      {
+        "texto": "sus",
+        "inicioMs": 25552,
+        "finMs": 25676
+      }
+    ],
+    [
+      {
+        "texto": "rivales",
+        "inicioMs": 25728,
+        "finMs": 26203
+      },
+      {
+        "texto": "y",
+        "inicioMs": 26400,
+        "finMs": 26463
+      },
+      {
+        "texto": "rompió",
+        "inicioMs": 26535,
+        "finMs": 26887
+      }
+    ],
+    [
+      {
+        "texto": "veinticuatro",
+        "inicioMs": 26928,
+        "finMs": 27600
+      },
+      {
+        "texto": "años",
+        "inicioMs": 27661,
+        "finMs": 27951
+      },
+      {
+        "texto": "de",
+        "inicioMs": 27993,
+        "finMs": 28034
+      },
+      {
+        "texto": "dominio.",
+        "inicioMs": 28085,
+        "finMs": 28799
+      }
+    ],
+    [
+      {
+        "texto": "Pero",
+        "inicioMs": 29464,
+        "finMs": 29671
+      },
+      {
+        "texto": "en",
+        "inicioMs": 29692,
+        "finMs": 29744
+      }
+    ],
+    [
+      {
+        "texto": "la",
+        "inicioMs": 29806,
+        "finMs": 29879
+      },
+      {
+        "texto": "cima",
+        "inicioMs": 29920,
+        "finMs": 30240
+      },
+      {
+        "texto": "absoluta,",
+        "inicioMs": 30282,
+        "finMs": 31088
+      }
+    ],
+    [
+      {
+        "texto": "la",
+        "inicioMs": 31182,
+        "finMs": 31285
+      },
+      {
+        "texto": "paranoia",
+        "inicioMs": 31347,
+        "finMs": 31895
+      },
+      {
+        "texto": "lo",
+        "inicioMs": 31947,
+        "finMs": 32029
+      },
+      {
+        "texto": "devoró.",
+        "inicioMs": 32070,
+        "finMs": 32649
+      }
+    ],
+    [
+      {
+        "texto": "Renunció",
+        "inicioMs": 32918,
+        "finMs": 33373
+      },
+      {
+        "texto": "a",
+        "inicioMs": 33436,
+        "finMs": 33456
+      },
+      {
+        "texto": "su",
+        "inicioMs": 33508,
+        "finMs": 33591
+      },
+      {
+        "texto": "corona,",
+        "inicioMs": 33642,
+        "finMs": 34118
+      }
+    ],
+    [
+      {
+        "texto": "rechazó",
+        "inicioMs": 34315,
+        "finMs": 34645
+      },
+      {
+        "texto": "millones",
+        "inicioMs": 34697,
+        "finMs": 35287
+      }
+    ],
+    [
+      {
+        "texto": "y",
+        "inicioMs": 35349,
+        "finMs": 35379
+      },
+      {
+        "texto": "desapareció",
+        "inicioMs": 35441,
+        "finMs": 36124
+      },
+      {
+        "texto": "del",
+        "inicioMs": 36175,
+        "finMs": 36300
+      },
+      {
+        "texto": "mundo.",
+        "inicioMs": 36352,
+        "finMs": 36920
+      }
+    ],
+    [
+      {
+        "texto": "Perseguido",
+        "inicioMs": 37586,
+        "finMs": 38041
+      },
+      {
+        "texto": "por",
+        "inicioMs": 38082,
+        "finMs": 38206
+      },
+      {
+        "texto": "órdenes",
+        "inicioMs": 38258,
+        "finMs": 38620
+      }
+    ],
+    [
+      {
+        "texto": "de",
+        "inicioMs": 38662,
+        "finMs": 38723
+      },
+      {
+        "texto": "arresto",
+        "inicioMs": 38775,
+        "finMs": 39261
+      }
+    ],
+    [
+      {
+        "texto": "y",
+        "inicioMs": 39406,
+        "finMs": 39499
+      },
+      {
+        "texto": "aislado",
+        "inicioMs": 39561,
+        "finMs": 40140
+      },
+      {
+        "texto": "de",
+        "inicioMs": 40192,
+        "finMs": 40264
+      },
+      {
+        "texto": "todos,",
+        "inicioMs": 40326,
+        "finMs": 40874
+      }
+    ],
+    [
+      {
+        "texto": "volvió",
+        "inicioMs": 41050,
+        "finMs": 41556
+      },
+      {
+        "texto": "al",
+        "inicioMs": 41650,
+        "finMs": 41764
+      },
+      {
+        "texto": "único",
+        "inicioMs": 41867,
+        "finMs": 42156
+      }
+    ],
+    [
+      {
+        "texto": "lugar",
+        "inicioMs": 42208,
+        "finMs": 42621
+      },
+      {
+        "texto": "donde",
+        "inicioMs": 42798,
+        "finMs": 43108
+      },
+      {
+        "texto": "alguna",
+        "inicioMs": 43170,
+        "finMs": 43552
+      }
+    ],
+    [
+      {
+        "texto": "vez",
+        "inicioMs": 43604,
+        "finMs": 43790
+      },
+      {
+        "texto": "fue",
+        "inicioMs": 43852,
+        "finMs": 43976
+      },
+      {
+        "texto": "feliz:",
+        "inicioMs": 44038,
+        "finMs": 44700
+      }
+    ],
+    [
+      {
+        "texto": "la",
+        "inicioMs": 44896,
+        "finMs": 44990
+      },
+      {
+        "texto": "fría",
+        "inicioMs": 45062,
+        "finMs": 45331
+      },
+      {
+        "texto": "Islandia.",
+        "inicioMs": 45393,
+        "finMs": 46199
+      }
+    ],
+    [
+      {
+        "texto": "Allí",
+        "inicioMs": 46865,
+        "finMs": 47103
+      },
+      {
+        "texto": "murió",
+        "inicioMs": 47154,
+        "finMs": 47434
+      },
+      {
+        "texto": "solo",
+        "inicioMs": 47495,
+        "finMs": 47785
+      }
+    ],
+    [
+      {
+        "texto": "a",
+        "inicioMs": 47836,
+        "finMs": 47858
+      },
+      {
+        "texto": "los",
+        "inicioMs": 47899,
+        "finMs": 48002
+      },
+      {
+        "texto": "sesenta",
+        "inicioMs": 48023,
+        "finMs": 48385
+      }
+    ],
+    [
+      {
+        "texto": "y",
+        "inicioMs": 48415,
+        "finMs": 48437
+      },
+      {
+        "texto": "cuatro",
+        "inicioMs": 48498,
+        "finMs": 48829
+      },
+      {
+        "texto": "años...",
+        "inicioMs": 48870,
+        "finMs": 49316
+      }
+    ],
+    [
+      {
+        "texto": "exactamente",
+        "inicioMs": 49572,
+        "finMs": 50388
+      },
+      {
+        "texto": "uno",
+        "inicioMs": 50481,
+        "finMs": 50709
+      },
+      {
+        "texto": "por",
+        "inicioMs": 50770,
+        "finMs": 50905
+      }
+    ],
+    [
+      {
+        "texto": "cada",
+        "inicioMs": 50967,
+        "finMs": 51205
+      },
+      {
+        "texto": "casilla",
+        "inicioMs": 51257,
+        "finMs": 51671
+      },
+      {
+        "texto": "del",
+        "inicioMs": 51722,
+        "finMs": 51846
+      }
+    ],
+    [
+      {
+        "texto": "tablero",
+        "inicioMs": 51909,
+        "finMs": 52322
+      },
+      {
+        "texto": "que",
+        "inicioMs": 52363,
+        "finMs": 52446
+      },
+      {
+        "texto": "terminó",
+        "inicioMs": 52497,
+        "finMs": 52943
+      },
+      {
+        "texto": "odiando.",
+        "inicioMs": 53015,
+        "finMs": 53811
+      }
+    ]
+  ]
+}

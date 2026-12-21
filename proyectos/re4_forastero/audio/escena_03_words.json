@@ -1,0 +1,147 @@
+[
+ {
+  "palabra": "De",
+  "inicio_ms": 0,
+  "duracion_ms": 151
+ },
+ {
+  "palabra": "golpe,",
+  "inicio_ms": 197,
+  "duracion_ms": 395
+ },
+ {
+  "palabra": "el",
+  "inicio_ms": 639,
+  "duracion_ms": 116
+ },
+ {
+  "palabra": "silencio",
+  "inicio_ms": 813,
+  "duracion_ms": 418
+ },
+ {
+  "palabra": "se",
+  "inicio_ms": 1277,
+  "duracion_ms": 90
+ },
+ {
+  "palabra": "rompe",
+  "inicio_ms": 1416,
+  "duracion_ms": 407
+ },
+ {
+  "palabra": "y",
+  "inicio_ms": 2256,
+  "duracion_ms": 93
+ },
+ {
+  "palabra": "se",
+  "inicio_ms": 2419,
+  "duracion_ms": 90
+ },
+ {
+  "palabra": "abren",
+  "inicio_ms": 2558,
+  "duracion_ms": 220
+ },
+ {
+  "palabra": "todas",
+  "inicio_ms": 2836,
+  "duracion_ms": 244
+ },
+ {
+  "palabra": "las",
+  "inicio_ms": 3138,
+  "duracion_ms": 105
+ },
+ {
+  "palabra": "puertas.",
+  "inicio_ms": 3301,
+  "duracion_ms": 813
+ },
+ {
+  "palabra": "Salen",
+  "inicio_ms": 4364,
+  "duracion_ms": 383
+ },
+ {
+  "palabra": "decenas",
+  "inicio_ms": 4805,
+  "duracion_ms": 407
+ },
+ {
+  "palabra": "de",
+  "inicio_ms": 5258,
+  "duracion_ms": 90
+ },
+ {
+  "palabra": "aldeanos",
+  "inicio_ms": 5362,
+  "duracion_ms": 952
+ },
+ {
+  "palabra": "con",
+  "inicio_ms": 6434,
+  "duracion_ms": 221
+ },
+ {
+  "palabra": "horcas,",
+  "inicio_ms": 6701,
+  "duracion_ms": 441
+ },
+ {
+  "palabra": "antorchas",
+  "inicio_ms": 7189,
+  "duracion_ms": 615
+ },
+ {
+  "palabra": "y",
+  "inicio_ms": 7874,
+  "duracion_ms": 90
+ },
+ {
+  "palabra": "hachas.",
+  "inicio_ms": 7967,
+  "duracion_ms": 696
+ },
+ {
+  "palabra": "En",
+  "inicio_ms": 8963,
+  "duracion_ms": 128
+ },
+ {
+  "palabra": "segundos",
+  "inicio_ms": 9149,
+  "duracion_ms": 545
+ },
+ {
+  "palabra": "cierran",
+  "inicio_ms": 9752,
+  "duracion_ms": 384
+ },
+ {
+  "palabra": "cada",
+  "inicio_ms": 10182,
+  "duracion_ms": 197
+ },
+ {
+  "palabra": "salida.",
+  "inicio_ms": 10426,
+  "duracion_ms": 766
+ },
+ {
+  "palabra": "Estás",
+  "inicio_ms": 11543,
+  "duracion_ms": 337
+ },
+ {
+  "palabra": "completamente",
+  "inicio_ms": 11938,
+  "duracion_ms": 673
+ },
+ {
+  "palabra": "rodeado.",
+  "inicio_ms": 12669,
+  "duracion_ms": 824
+ }
+]

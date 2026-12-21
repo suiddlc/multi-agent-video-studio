@@ -1,0 +1,56 @@
+{
+  "voice_id": "onwK4e9ZLuTAKqWW03F9",
+  "modelo": "eleven_multilingual_v2",
+  "ajustes": {
+    "stability": 0.28,
+    "similarity_boost": 0.8,
+    "style": 0.65,
+    "use_speaker_boost": true,
+    "speed": 1.15
+  },
+  "formato_api": "mp3_44100_128",
+  "cache": "audio/tomas/fd3fcd18872ed1f2.mp3",
+  "factor_atempo": 1.041,
+  "duracion_s": 51.917,
+  "palabras": 130,
+  "escenas": [
+    {
+      "id": "e1",
+      "texto": "Horas después de morir en este cuarto de hotel, el gobierno de Estados Unidos confiscó todos sus secretos.",
+      "inicio_ms": 300,
+      "fin_ms": 6322
+    },
+    {
+      "id": "e2",
+      "texto": "Nikola Tesla estuvo a punto de darle energía inalámbrica gratuita al planeta entero con la torre Wardenclyffe... hasta que le cortaron los fondos y la derribaron.",
+      "inicio_ms": 6997,
+      "fin_ms": 15849
+    },
+    {
+      "id": "e3",
+      "texto": "Arruinado y solo en la habitación treinta y tres veintisiete del Hotel New Yorker, cuidaba una paloma blanca mientras escribía fórmulas sobre un arma capaz de detener ejércitos.",
+      "inicio_ms": 16524,
+      "fin_ms": 27202
+    },
+    {
+      "id": "e4",
+      "texto": "En enero de mil novecientos cuarenta y tres muere en silencio. De inmediato, agentes federales irrumpen y se llevan ochenta baúles bajo secreto de estado.",
+      "inicio_ms": 27877,
+      "fin_ms": 37067
+    },
+    {
+      "id": "e5",
+      "texto": "Años después devolvieron algunas cajas... pero los documentos de su caja fuerte privada desaparecieron sin dejar rastro.",
+      "inicio_ms": 37742,
+      "fin_ms": 44134
+    },
+    {
+      "id": "e6",
+      "texto": "Porque para los dueños del mundo, un genio que quería regalar la energía... era demasiado peligroso.",
+      "inicio_ms": 44809,
+      "fin_ms": 50804
+    }
+  ],
+  "narracion": "audio/narracion.wav",
+  "props": "remotion_studio/props_nikola_tesla.json"
+}

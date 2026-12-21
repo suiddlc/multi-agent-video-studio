@@ -1,0 +1,9 @@
+{
+  "modelo": "eleven_multilingual_v2",
+  "perfiles": {
+    "misterio_profundo": {"voice_id": "onwK4e9ZLuTAKqWW03F9", "stability": 0.28, "similarity_boost": 0.80, "style": 0.65, "uso": "misterios, ciencia, secretos de estado"},
+    "narrador_intimo": {"voice_id": "JBFqnCBsd6RMkjVDRZzb", "stability": 0.40, "similarity_boost": 0.80, "style": 0.45, "uso": "literatura, relatos emotivos"},
+    "dramatico_intenso": {"voice_id": "pNInz6obpgDQGcFmaJgB", "stability": 0.30, "similarity_boost": 0.75, "style": 0.70, "uso": "conflictos, giros, personajes extremos"},
+    "relato_historico": {"voice_id": "EXAVITQu4vr4xnSDxMaL", "stability": 0.50, "similarity_boost": 0.80, "style": 0.35, "uso": "biografías y contexto histórico"}
+  }
+}

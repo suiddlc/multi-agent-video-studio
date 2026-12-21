@@ -1,0 +1,162 @@
+[
+  {
+    "palabra": "Me",
+    "inicio_ms": 0,
+    "duracion_ms": 140
+  },
+  {
+    "palabra": "dijeron",
+    "inicio_ms": 140,
+    "duracion_ms": 440
+  },
+  {
+    "palabra": "que",
+    "inicio_ms": 580,
+    "duracion_ms": 160
+  },
+  {
+    "palabra": "nadie",
+    "inicio_ms": 740,
+    "duracion_ms": 240
+  },
+  {
+    "palabra": "había",
+    "inicio_ms": 980,
+    "duracion_ms": 300
+  },
+  {
+    "palabra": "subido",
+    "inicio_ms": 1280,
+    "duracion_ms": 480
+  },
+  {
+    "palabra": "al",
+    "inicio_ms": 1760,
+    "duracion_ms": 140
+  },
+  {
+    "palabra": "faro",
+    "inicio_ms": 1900,
+    "duracion_ms": 360
+  },
+  {
+    "palabra": "desde",
+    "inicio_ms": 2260,
+    "duracion_ms": 140
+  },
+  {
+    "palabra": "hacía",
+    "inicio_ms": 2400,
+    "duracion_ms": 400
+  },
+  {
+    "palabra": "treinta",
+    "inicio_ms": 2800,
+    "duracion_ms": 400
+  },
+  {
+    "palabra": "años",
+    "inicio_ms": 3200,
+    "duracion_ms": 440
+  },
+  {
+    "palabra": "Por",
+    "inicio_ms": 4100,
+    "duracion_ms": 120
+  },
+  {
+    "palabra": "eso",
+    "inicio_ms": 4220,
+    "duracion_ms": 200
+  },
+  {
+    "palabra": "acepté",
+    "inicio_ms": 4420,
+    "duracion_ms": 460
+  },
+  {
+    "palabra": "la",
+    "inicio_ms": 4880,
+    "duracion_ms": 40
+  },
+  {
+    "palabra": "prueba",
+    "inicio_ms": 4920,
+    "duracion_ms": 340
+  },
+  {
+    "palabra": "grabar",
+    "inicio_ms": 5640,
+    "duracion_ms": 320
+  },
+  {
+    "palabra": "una",
+    "inicio_ms": 5960,
+    "duracion_ms": 140
+  },
+  {
+    "palabra": "hora",
+    "inicio_ms": 6100,
+    "duracion_ms": 260
+  },
+  {
+    "palabra": "en",
+    "inicio_ms": 6360,
+    "duracion_ms": 140
+  },
+  {
+    "palabra": "el",
+    "inicio_ms": 6500,
+    "duracion_ms": 80
+  },
+  {
+    "palabra": "lugar",
+    "inicio_ms": 6580,
+    "duracion_ms": 240
+  },
+  {
+    "palabra": "más",
+    "inicio_ms": 6820,
+    "duracion_ms": 320
+  },
+  {
+    "palabra": "aislado",
+    "inicio_ms": 7140,
+    "duracion_ms": 500
+  },
+  {
+    "palabra": "de",
+    "inicio_ms": 7640,
+    "duracion_ms": 100
+  },
+  {
+    "palabra": "la",
+    "inicio_ms": 7740,
+    "duracion_ms": 100
+  },
+  {
+    "palabra": "costa",
+    "inicio_ms": 7840,
+    "duracion_ms": 460
+  },
+  {
+    "palabra": "Nadie",
+    "inicio_ms": 8620,
+    "duracion_ms": 400
+  },
+  {
+    "palabra": "me",
+    "inicio_ms": 9020,
+    "duracion_ms": 120
+  },
+  {
+    "palabra": "pidió",
+    "inicio_ms": 9140,
+    "duracion_ms": 340
+  },
+  {
+    "palabra": "explicaciones",
+    "inicio_ms": 9480,
+    "duracion_ms": 740
+  }
+]

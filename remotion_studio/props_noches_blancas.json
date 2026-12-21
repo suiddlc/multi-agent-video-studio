@@ -1,0 +1,909 @@
+{
+ "durationInFrames": 1742,
+ "audio": "proyectos/noches_blancas/mezcla.wav",
+ "marcas": {
+  "e1": {
+   "inicioMs": 0,
+   "finMs": 6248
+  },
+  "e2": {
+   "inicioMs": 6698,
+   "finMs": 15839
+  },
+  "e3": {
+   "inicioMs": 16289,
+   "finMs": 23841
+  },
+  "e4": {
+   "inicioMs": 24292,
+   "finMs": 32603
+  },
+  "e5": {
+   "inicioMs": 33053,
+   "finMs": 44291
+  },
+  "e6": {
+   "inicioMs": 44891,
+   "finMs": 56847
+  }
+ },
+ "bloques": [
+  [
+   {
+    "texto": "Imagina",
+    "inicioMs": 0,
+    "finMs": 458
+   },
+   {
+    "texto": "vivir",
+    "inicioMs": 500,
+    "finMs": 765
+   },
+   {
+    "texto": "26",
+    "inicioMs": 816,
+    "finMs": 1356
+   }
+  ],
+  [
+   {
+    "texto": "años",
+    "inicioMs": 1397,
+    "finMs": 1672
+   },
+   {
+    "texto": "en",
+    "inicioMs": 1734,
+    "finMs": 1824
+   },
+   {
+    "texto": "una",
+    "inicioMs": 1845,
+    "finMs": 1957
+   },
+   {
+    "texto": "ciudad",
+    "inicioMs": 1988,
+    "finMs": 2284
+   }
+  ],
+  [
+   {
+    "texto": "entera",
+    "inicioMs": 2325,
+    "finMs": 2947
+   },
+   {
+    "texto": "y",
+    "inicioMs": 3191,
+    "finMs": 3281
+   },
+   {
+    "texto": "no",
+    "inicioMs": 3344,
+    "finMs": 3434
+   }
+  ],
+  [
+   {
+    "texto": "haber",
+    "inicioMs": 3457,
+    "finMs": 3661
+   },
+   {
+    "texto": "cruzado",
+    "inicioMs": 3722,
+    "finMs": 4129
+   },
+   {
+    "texto": "una",
+    "inicioMs": 4191,
+    "finMs": 4333
+   },
+   {
+    "texto": "sola",
+    "inicioMs": 4395,
+    "finMs": 4599
+   }
+  ],
+  [
+   {
+    "texto": "palabra",
+    "inicioMs": 4640,
+    "finMs": 4986
+   },
+   {
+    "texto": "con",
+    "inicioMs": 5037,
+    "finMs": 5149
+   },
+   {
+    "texto": "una",
+    "inicioMs": 5200,
+    "finMs": 5302
+   },
+   {
+    "texto": "mujer.",
+    "inicioMs": 5343,
+    "finMs": 6240
+   }
+  ],
+  [
+   {
+    "texto": "Es",
+    "inicioMs": 6698,
+    "finMs": 6861
+   },
+   {
+    "texto": "una",
+    "inicioMs": 6922,
+    "finMs": 7025
+   },
+   {
+    "texto": "noche",
+    "inicioMs": 7065,
+    "finMs": 7269
+   }
+  ],
+  [
+   {
+    "texto": "blanca",
+    "inicioMs": 7310,
+    "finMs": 7626
+   },
+   {
+    "texto": "en",
+    "inicioMs": 7656,
+    "finMs": 7746
+   },
+   {
+    "texto": "San",
+    "inicioMs": 7758,
+    "finMs": 7870
+   },
+   {
+    "texto": "Petersburgo:",
+    "inicioMs": 7921,
+    "finMs": 8655
+   }
+  ],
+  [
+   {
+    "texto": "el",
+    "inicioMs": 8757,
+    "finMs": 8880
+   },
+   {
+    "texto": "cielo",
+    "inicioMs": 8931,
+    "finMs": 9165
+   },
+   {
+    "texto": "nunca",
+    "inicioMs": 9217,
+    "finMs": 9451
+   }
+  ],
+  [
+   {
+    "texto": "termina",
+    "inicioMs": 9492,
+    "finMs": 9819
+   },
+   {
+    "texto": "de",
+    "inicioMs": 9859,
+    "finMs": 9949
+   },
+   {
+    "texto": "oscurecer.",
+    "inicioMs": 9961,
+    "finMs": 10695
+   }
+  ],
+  [
+   {
+    "texto": "Y",
+    "inicioMs": 11178,
+    "finMs": 11268
+   },
+   {
+    "texto": "junto",
+    "inicioMs": 11310,
+    "finMs": 11523
+   },
+   {
+    "texto": "al",
+    "inicioMs": 11554,
+    "finMs": 11644
+   },
+   {
+    "texto": "canal,",
+    "inicioMs": 11667,
+    "finMs": 12034
+   }
+  ],
+  [
+   {
+    "texto": "sola",
+    "inicioMs": 12095,
+    "finMs": 12798
+   },
+   {
+    "texto": "una",
+    "inicioMs": 12931,
+    "finMs": 13093
+   },
+   {
+    "texto": "joven",
+    "inicioMs": 13145,
+    "finMs": 13410
+   },
+   {
+    "texto": "llora.",
+    "inicioMs": 13431,
+    "finMs": 13930
+   }
+  ],
+  [
+   {
+    "texto": "Se",
+    "inicioMs": 14318,
+    "finMs": 14451
+   },
+   {
+    "texto": "llama",
+    "inicioMs": 14481,
+    "finMs": 14695
+   },
+   {
+    "texto": "Nástenka.",
+    "inicioMs": 14736,
+    "finMs": 15827
+   }
+  ],
+  [
+   {
+    "texto": "Un",
+    "inicioMs": 16289,
+    "finMs": 16411
+   },
+   {
+    "texto": "borracho",
+    "inicioMs": 16452,
+    "finMs": 16839
+   },
+   {
+    "texto": "la",
+    "inicioMs": 16880,
+    "finMs": 16970
+   },
+   {
+    "texto": "acosa,",
+    "inicioMs": 16992,
+    "finMs": 17421
+   }
+  ],
+  [
+   {
+    "texto": "y",
+    "inicioMs": 17452,
+    "finMs": 17542
+   },
+   {
+    "texto": "tú",
+    "inicioMs": 17554,
+    "finMs": 17644
+   },
+   {
+    "texto": "la",
+    "inicioMs": 17686,
+    "finMs": 17776
+   },
+   {
+    "texto": "salvas.",
+    "inicioMs": 17788,
+    "finMs": 18308
+   }
+  ],
+  [
+   {
+    "texto": "Se",
+    "inicioMs": 18644,
+    "finMs": 18777
+   },
+   {
+    "texto": "hacen",
+    "inicioMs": 18808,
+    "finMs": 19001
+   },
+   {
+    "texto": "amigos",
+    "inicioMs": 19042,
+    "finMs": 19684
+   }
+  ],
+  [
+   {
+    "texto": "pero",
+    "inicioMs": 19970,
+    "finMs": 20174
+   },
+   {
+    "texto": "ella",
+    "inicioMs": 20215,
+    "finMs": 20348
+   },
+   {
+    "texto": "te",
+    "inicioMs": 20388,
+    "finMs": 20478
+   }
+  ],
+  [
+   {
+    "texto": "pone",
+    "inicioMs": 20500,
+    "finMs": 20714
+   },
+   {
+    "texto": "una",
+    "inicioMs": 20785,
+    "finMs": 20938
+   },
+   {
+    "texto": "sola",
+    "inicioMs": 20979,
+    "finMs": 21163
+   },
+   {
+    "texto": "condición:",
+    "inicioMs": 21203,
+    "finMs": 21866
+   }
+  ],
+  [
+   {
+    "texto": "¡No",
+    "inicioMs": 22111,
+    "finMs": 22417
+   },
+   {
+    "texto": "te",
+    "inicioMs": 22458,
+    "finMs": 22548
+   }
+  ],
+  [
+   {
+    "texto": "enamores",
+    "inicioMs": 22601,
+    "finMs": 22998
+   },
+   {
+    "texto": "de",
+    "inicioMs": 23039,
+    "finMs": 23129
+   },
+   {
+    "texto": "mí!",
+    "inicioMs": 23130,
+    "finMs": 23833
+   }
+  ],
+  [
+   {
+    "texto": "Cuatro",
+    "inicioMs": 24292,
+    "finMs": 24639
+   },
+   {
+    "texto": "noches",
+    "inicioMs": 24679,
+    "finMs": 24934
+   },
+   {
+    "texto": "caminan",
+    "inicioMs": 24985,
+    "finMs": 25414
+   }
+  ],
+  [
+   {
+    "texto": "y",
+    "inicioMs": 25515,
+    "finMs": 25605
+   },
+   {
+    "texto": "hablan",
+    "inicioMs": 25638,
+    "finMs": 25882
+   },
+   {
+    "texto": "sin",
+    "inicioMs": 25933,
+    "finMs": 26066
+   },
+   {
+    "texto": "parar.",
+    "inicioMs": 26107,
+    "finMs": 26616
+   }
+  ],
+  [
+   {
+    "texto": "Tú",
+    "inicioMs": 27004,
+    "finMs": 27188
+   },
+   {
+    "texto": "le",
+    "inicioMs": 27269,
+    "finMs": 27359
+   },
+   {
+    "texto": "entregas",
+    "inicioMs": 27382,
+    "finMs": 27810
+   }
+  ],
+  [
+   {
+    "texto": "toda",
+    "inicioMs": 27871,
+    "finMs": 28096
+   },
+   {
+    "texto": "tu",
+    "inicioMs": 28136,
+    "finMs": 28226
+   },
+   {
+    "texto": "soledad",
+    "inicioMs": 28258,
+    "finMs": 28860
+   },
+   {
+    "texto": "y",
+    "inicioMs": 29211,
+    "finMs": 29301
+   }
+  ],
+  [
+   {
+    "texto": "ella",
+    "inicioMs": 29333,
+    "finMs": 29487
+   },
+   {
+    "texto": "te",
+    "inicioMs": 29527,
+    "finMs": 29617
+   },
+   {
+    "texto": "confiesa",
+    "inicioMs": 29629,
+    "finMs": 30058
+   }
+  ],
+  [
+   {
+    "texto": "que",
+    "inicioMs": 30108,
+    "finMs": 30198
+   },
+   {
+    "texto": "lleva",
+    "inicioMs": 30200,
+    "finMs": 30425
+   },
+   {
+    "texto": "un",
+    "inicioMs": 30485,
+    "finMs": 30575
+   },
+   {
+    "texto": "año",
+    "inicioMs": 30608,
+    "finMs": 30852
+   }
+  ],
+  [
+   {
+    "texto": "esperando",
+    "inicioMs": 30883,
+    "finMs": 31321
+   },
+   {
+    "texto": "a",
+    "inicioMs": 31352,
+    "finMs": 31442
+   },
+   {
+    "texto": "su",
+    "inicioMs": 31403,
+    "finMs": 31493
+   },
+   {
+    "texto": "prometido.",
+    "inicioMs": 31526,
+    "finMs": 32597
+   }
+  ],
+  [
+   {
+    "texto": "Cuando",
+    "inicioMs": 33053,
+    "finMs": 33308
+   },
+   {
+    "texto": "por",
+    "inicioMs": 33349,
+    "finMs": 33451
+   },
+   {
+    "texto": "fin",
+    "inicioMs": 33502,
+    "finMs": 33624
+   },
+   {
+    "texto": "cree",
+    "inicioMs": 33665,
+    "finMs": 33827
+   }
+  ],
+  [
+   {
+    "texto": "que",
+    "inicioMs": 33858,
+    "finMs": 33948
+   },
+   {
+    "texto": "él",
+    "inicioMs": 33991,
+    "finMs": 34093
+   },
+   {
+    "texto": "no",
+    "inicioMs": 34154,
+    "finMs": 34244
+   },
+   {
+    "texto": "volverá,",
+    "inicioMs": 34246,
+    "finMs": 34766
+   }
+  ],
+  [
+   {
+    "texto": "te",
+    "inicioMs": 34838,
+    "finMs": 34940
+   },
+   {
+    "texto": "dice",
+    "inicioMs": 34980,
+    "finMs": 35174
+   },
+   {
+    "texto": "que",
+    "inicioMs": 35214,
+    "finMs": 35304
+   },
+   {
+    "texto": "sí",
+    "inicioMs": 35337,
+    "finMs": 35744
+   }
+  ],
+  [
+   {
+    "texto": "que",
+    "inicioMs": 36096,
+    "finMs": 36186
+   },
+   {
+    "texto": "va",
+    "inicioMs": 36229,
+    "finMs": 36319
+   },
+   {
+    "texto": "a",
+    "inicioMs": 36351,
+    "finMs": 36441
+   },
+   {
+    "texto": "quererte.",
+    "inicioMs": 36422,
+    "finMs": 37105
+   }
+  ],
+  [
+   {
+    "texto": "Y",
+    "inicioMs": 37554,
+    "finMs": 37644
+   },
+   {
+    "texto": "entonces",
+    "inicioMs": 37697,
+    "finMs": 38400
+   },
+   {
+    "texto": "una",
+    "inicioMs": 38686,
+    "finMs": 38870
+   }
+  ],
+  [
+   {
+    "texto": "sombra",
+    "inicioMs": 38930,
+    "finMs": 39236
+   },
+   {
+    "texto": "bajo",
+    "inicioMs": 39277,
+    "finMs": 39450
+   },
+   {
+    "texto": "la",
+    "inicioMs": 39491,
+    "finMs": 39581
+   },
+   {
+    "texto": "farola.",
+    "inicioMs": 39593,
+    "finMs": 40154
+   }
+  ],
+  [
+   {
+    "texto": "Es",
+    "inicioMs": 40541,
+    "finMs": 40694
+   },
+   {
+    "texto": "él.",
+    "inicioMs": 40735,
+    "finMs": 41071
+   }
+  ],
+  [
+   {
+    "texto": "Ella",
+    "inicioMs": 41554,
+    "finMs": 41819
+   },
+   {
+    "texto": "corre",
+    "inicioMs": 41870,
+    "finMs": 42094
+   }
+  ],
+  [
+   {
+    "texto": "a",
+    "inicioMs": 42125,
+    "finMs": 42215
+   },
+   {
+    "texto": "sus",
+    "inicioMs": 42176,
+    "finMs": 42319
+   },
+   {
+    "texto": "brazos,",
+    "inicioMs": 42359,
+    "finMs": 42859
+   }
+  ],
+  [
+   {
+    "texto": "sin",
+    "inicioMs": 42941,
+    "finMs": 43114
+   },
+   {
+    "texto": "mirar",
+    "inicioMs": 43135,
+    "finMs": 43379
+   },
+   {
+    "texto": "atrás.",
+    "inicioMs": 43430,
+    "finMs": 44287
+   }
+  ],
+  [
+   {
+    "texto": "Al",
+    "inicioMs": 44891,
+    "finMs": 45064
+   },
+   {
+    "texto": "día",
+    "inicioMs": 45105,
+    "finMs": 45247
+   },
+   {
+    "texto": "siguiente",
+    "inicioMs": 45298,
+    "finMs": 45676
+   }
+  ],
+  [
+   {
+    "texto": "llega",
+    "inicioMs": 45696,
+    "finMs": 45921
+   },
+   {
+    "texto": "una",
+    "inicioMs": 45962,
+    "finMs": 46084
+   },
+   {
+    "texto": "carta:",
+    "inicioMs": 46135,
+    "finMs": 46707
+   }
+  ],
+  [
+   {
+    "texto": "te",
+    "inicioMs": 47189,
+    "finMs": 47281
+   },
+   {
+    "texto": "pide",
+    "inicioMs": 47322,
+    "finMs": 47526
+   },
+   {
+    "texto": "perdón",
+    "inicioMs": 47577,
+    "finMs": 47985
+   },
+   {
+    "texto": "y",
+    "inicioMs": 48046,
+    "finMs": 48148
+   }
+  ],
+  [
+   {
+    "texto": "te",
+    "inicioMs": 48219,
+    "finMs": 48309
+   },
+   {
+    "texto": "agradece",
+    "inicioMs": 48291,
+    "finMs": 48709
+   },
+   {
+    "texto": "tu",
+    "inicioMs": 48739,
+    "finMs": 48829
+   },
+   {
+    "texto": "amistad.",
+    "inicioMs": 48832,
+    "finMs": 49423
+   }
+  ],
+  [
+   {
+    "texto": "Vuelves",
+    "inicioMs": 49759,
+    "finMs": 50106
+   },
+   {
+    "texto": "a",
+    "inicioMs": 50157,
+    "finMs": 50247
+   },
+   {
+    "texto": "estar",
+    "inicioMs": 50208,
+    "finMs": 50432
+   }
+  ],
+  [
+   {
+    "texto": "solo",
+    "inicioMs": 50493,
+    "finMs": 50993
+   },
+   {
+    "texto": "pero",
+    "inicioMs": 51344,
+    "finMs": 51517
+   },
+   {
+    "texto": "bendices",
+    "inicioMs": 51538,
+    "finMs": 51966
+   }
+  ],
+  [
+   {
+    "texto": "ese",
+    "inicioMs": 52068,
+    "finMs": 52252
+   },
+   {
+    "texto": "minuto",
+    "inicioMs": 52302,
+    "finMs": 52608
+   },
+   {
+    "texto": "de",
+    "inicioMs": 52649,
+    "finMs": 52739
+   },
+   {
+    "texto": "felicidad.",
+    "inicioMs": 52741,
+    "finMs": 53414
+   }
+  ],
+  [
+   {
+    "texto": "Porque",
+    "inicioMs": 53863,
+    "finMs": 54148
+   },
+   {
+    "texto": "a",
+    "inicioMs": 54189,
+    "finMs": 54279
+   },
+   {
+    "texto": "veces",
+    "inicioMs": 54250,
+    "finMs": 54729
+   }
+  ],
+  [
+   {
+    "texto": "un",
+    "inicioMs": 54810,
+    "finMs": 54933
+   },
+   {
+    "texto": "minuto",
+    "inicioMs": 54974,
+    "finMs": 55239
+   },
+   {
+    "texto": "basta",
+    "inicioMs": 55279,
+    "finMs": 55565
+   }
+  ],
+  [
+   {
+    "texto": "para",
+    "inicioMs": 55606,
+    "finMs": 55759
+   },
+   {
+    "texto": "toda",
+    "inicioMs": 55810,
+    "finMs": 56024
+   },
+   {
+    "texto": "una",
+    "inicioMs": 56064,
+    "finMs": 56187
+   },
+   {
+    "texto": "vida.",
+    "inicioMs": 56228,
+    "finMs": 56840
+   }
+  ]
+ ]
+}

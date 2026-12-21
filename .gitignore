@@ -1,0 +1,36 @@
+# --- Secrets (never publish) ---
+.env
+.env.*
+!.env.example
+*.key
+client_secrets.json
+token.json
+
+# --- Dependencies and build output ---
+node_modules/
+dist/
+build/
+out/
+__pycache__/
+*.pyc
+
+# --- Local tooling and personal config ---
+.obsidian/
+.playwright-mcp/
+**/.agents/
+**/assets/sfx/
+skills-lock.json
+
+# --- Heavy models, media and renders ---
+modelos_tts/
+*.mp4
+*.wav
+*.mp3
+proyectos/*/audio/tomas/
+proyectos/*/render/
+remotion_studio/public/proyectos/
+remotion_studio/public/musica/
+
+# --- Temporary audio/intermediate files ---
+proyectos/*/audio/tmp*/
+*.f32

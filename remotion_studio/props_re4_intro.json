@@ -1,0 +1,767 @@
+{
+ "durationInFrames": 1666,
+ "audio": "proyectos/re4_intro/narracion.wav",
+ "marcas": {
+  "existe": {
+   "inicioMs": 0,
+   "finMs": 1870
+  },
+  "borro": {
+   "inicioMs": 2370,
+   "finMs": 4325
+  },
+  "misil": {
+   "inicioMs": 4625,
+   "finMs": 5669
+  },
+  "anos": {
+   "inicioMs": 6519,
+   "finMs": 8051
+  },
+  "mision": {
+   "inicioMs": 8201,
+   "finMs": 10135
+  },
+  "hija": {
+   "inicioMs": 10435,
+   "finMs": 12582
+  },
+  "solo": {
+   "inicioMs": 13082,
+   "finMs": 14361
+  },
+  "chaqueta": {
+   "inicioMs": 14810,
+   "finMs": 17171
+  },
+  "pista": {
+   "inicioMs": 17871,
+   "finMs": 20658
+  },
+  "carretera": {
+   "inicioMs": 21058,
+   "finMs": 22626
+  },
+  "bosque": {
+   "inicioMs": 22976,
+   "finMs": 24974
+  },
+  "pajaro": {
+   "inicioMs": 25424,
+   "finMs": 26785
+  },
+  "pueblo": {
+   "inicioMs": 27536,
+   "finMs": 29683
+  },
+  "silencio": {
+   "inicioMs": 30132,
+   "finMs": 31703
+  },
+  "ninos": {
+   "inicioMs": 32204,
+   "finMs": 33139
+  },
+  "musica": {
+   "inicioMs": 33338,
+   "finMs": 34316
+  },
+  "saludos": {
+   "inicioMs": 34516,
+   "finMs": 35557
+  },
+  "puerta": {
+   "inicioMs": 36258,
+   "finMs": 37446
+  },
+  "foto": {
+   "inicioMs": 37595,
+   "finMs": 39081
+  },
+  "mira": {
+   "inicioMs": 39532,
+   "finMs": 40853
+  },
+  "hacha": {
+   "inicioMs": 41552,
+   "finMs": 42940
+  },
+  "reunen": {
+   "inicioMs": 43440,
+   "finMs": 45993
+  },
+  "corriendo": {
+   "inicioMs": 46693,
+   "finMs": 48582
+  },
+  "nopuede": {
+   "inicioMs": 48932,
+   "finMs": 49910
+  },
+  "entrar": {
+   "inicioMs": 50259,
+   "finMs": 51450
+  },
+  "elsolo": {
+   "inicioMs": 51850,
+   "finMs": 52636
+  },
+  "lobo": {
+   "inicioMs": 52885,
+   "finMs": 54220
+  }
+ },
+ "bloques": [
+  [
+   {
+    "texto": "Raccoon",
+    "inicioMs": 0,
+    "finMs": 470
+   },
+   {
+    "texto": "City",
+    "inicioMs": 470,
+    "finMs": 710
+   }
+  ],
+  [
+   {
+    "texto": "ya",
+    "inicioMs": 710,
+    "finMs": 1030
+   },
+   {
+    "texto": "no",
+    "inicioMs": 1030,
+    "finMs": 1210
+   },
+   {
+    "texto": "existe.",
+    "inicioMs": 1210,
+    "finMs": 1650
+   }
+  ],
+  [
+   {
+    "texto": "El",
+    "inicioMs": 2370,
+    "finMs": 2460
+   },
+   {
+    "texto": "gobierno",
+    "inicioMs": 2460,
+    "finMs": 2940
+   },
+   {
+    "texto": "la",
+    "inicioMs": 2940,
+    "finMs": 3280
+   }
+  ],
+  [
+   {
+    "texto": "borró",
+    "inicioMs": 3280,
+    "finMs": 3640
+   },
+   {
+    "texto": "del",
+    "inicioMs": 3640,
+    "finMs": 3780
+   },
+   {
+    "texto": "mapa.",
+    "inicioMs": 3780,
+    "finMs": 4080
+   }
+  ],
+  [
+   {
+    "texto": "Con",
+    "inicioMs": 4625,
+    "finMs": 4775
+   },
+   {
+    "texto": "un",
+    "inicioMs": 4775,
+    "finMs": 4895
+   },
+   {
+    "texto": "misil.",
+    "inicioMs": 4895,
+    "finMs": 5495
+   }
+  ],
+  [
+   {
+    "texto": "Seis",
+    "inicioMs": 6519,
+    "finMs": 6769
+   },
+   {
+    "texto": "años",
+    "inicioMs": 6769,
+    "finMs": 7169
+   },
+   {
+    "texto": "después,",
+    "inicioMs": 7169,
+    "finMs": 7649
+   }
+  ],
+  [
+   {
+    "texto": "un",
+    "inicioMs": 8201,
+    "finMs": 8333
+   },
+   {
+    "texto": "agente",
+    "inicioMs": 8333,
+    "finMs": 8631
+   }
+  ],
+  [
+   {
+    "texto": "recibe",
+    "inicioMs": 8731,
+    "finMs": 9351
+   },
+   {
+    "texto": "una",
+    "inicioMs": 9351,
+    "finMs": 9511
+   },
+   {
+    "texto": "misión:",
+    "inicioMs": 9511,
+    "finMs": 9971
+   }
+  ],
+  [
+   {
+    "texto": "rescatar",
+    "inicioMs": 10435,
+    "finMs": 10965
+   },
+   {
+    "texto": "a",
+    "inicioMs": 10965,
+    "finMs": 11125
+   },
+   {
+    "texto": "la",
+    "inicioMs": 11125,
+    "finMs": 11225
+   }
+  ],
+  [
+   {
+    "texto": "hija",
+    "inicioMs": 11225,
+    "finMs": 11605
+   },
+   {
+    "texto": "del",
+    "inicioMs": 11605,
+    "finMs": 11725
+   },
+   {
+    "texto": "presidente.",
+    "inicioMs": 11725,
+    "finMs": 12165
+   }
+  ],
+  [
+   {
+    "texto": "Y",
+    "inicioMs": 13082,
+    "finMs": 13192
+   },
+   {
+    "texto": "lo",
+    "inicioMs": 13192,
+    "finMs": 13312
+   },
+   {
+    "texto": "envían",
+    "inicioMs": 13312,
+    "finMs": 13752
+   },
+   {
+    "texto": "solo.",
+    "inicioMs": 13752,
+    "finMs": 14072
+   }
+  ],
+  [
+   {
+    "texto": "Con",
+    "inicioMs": 14810,
+    "finMs": 14940
+   },
+   {
+    "texto": "una",
+    "inicioMs": 14940,
+    "finMs": 15100
+   },
+   {
+    "texto": "chaqueta",
+    "inicioMs": 15100,
+    "finMs": 15620
+   }
+  ],
+  [
+   {
+    "texto": "marrón",
+    "inicioMs": 15620,
+    "finMs": 16160
+   },
+   {
+    "texto": "y",
+    "inicioMs": 16160,
+    "finMs": 16340
+   },
+   {
+    "texto": "una",
+    "inicioMs": 16340,
+    "finMs": 16460
+   },
+   {
+    "texto": "pistola.",
+    "inicioMs": 16460,
+    "finMs": 17000
+   }
+  ],
+  [
+   {
+    "texto": "La",
+    "inicioMs": 17871,
+    "finMs": 17961
+   },
+   {
+    "texto": "pista",
+    "inicioMs": 17961,
+    "finMs": 18261
+   },
+   {
+    "texto": "lleva",
+    "inicioMs": 18261,
+    "finMs": 18661
+   }
+  ],
+  [
+   {
+    "texto": "a",
+    "inicioMs": 18661,
+    "finMs": 18981
+   },
+   {
+    "texto": "un",
+    "inicioMs": 18981,
+    "finMs": 19081
+   },
+   {
+    "texto": "rincón",
+    "inicioMs": 19081,
+    "finMs": 19501
+   }
+  ],
+  [
+   {
+    "texto": "perdido",
+    "inicioMs": 19501,
+    "finMs": 19981
+   },
+   {
+    "texto": "de",
+    "inicioMs": 19981,
+    "finMs": 20071
+   },
+   {
+    "texto": "España.",
+    "inicioMs": 20071,
+    "finMs": 20321
+   }
+  ],
+  [
+   {
+    "texto": "Una",
+    "inicioMs": 21058,
+    "finMs": 21248
+   },
+   {
+    "texto": "carretera",
+    "inicioMs": 21248,
+    "finMs": 21868
+   },
+   {
+    "texto": "apartada.",
+    "inicioMs": 21868,
+    "finMs": 22488
+   }
+  ],
+  [
+   {
+    "texto": "Un",
+    "inicioMs": 22976,
+    "finMs": 23106
+   },
+   {
+    "texto": "bosque",
+    "inicioMs": 23106,
+    "finMs": 23646
+   },
+   {
+    "texto": "tragado",
+    "inicioMs": 23646,
+    "finMs": 24126
+   }
+  ],
+  [
+   {
+    "texto": "por",
+    "inicioMs": 24126,
+    "finMs": 24286
+   },
+   {
+    "texto": "la",
+    "inicioMs": 24286,
+    "finMs": 24426
+   },
+   {
+    "texto": "niebla.",
+    "inicioMs": 24426,
+    "finMs": 24786
+   }
+  ],
+  [
+   {
+    "texto": "Ni",
+    "inicioMs": 25424,
+    "finMs": 25594
+   },
+   {
+    "texto": "un",
+    "inicioMs": 25594,
+    "finMs": 25774
+   },
+   {
+    "texto": "solo",
+    "inicioMs": 25774,
+    "finMs": 26074
+   },
+   {
+    "texto": "pájaro.",
+    "inicioMs": 26074,
+    "finMs": 26674
+   }
+  ],
+  [
+   {
+    "texto": "Y",
+    "inicioMs": 27536,
+    "finMs": 27626
+   },
+   {
+    "texto": "al",
+    "inicioMs": 27626,
+    "finMs": 27746
+   },
+   {
+    "texto": "final",
+    "inicioMs": 27746,
+    "finMs": 28046
+   }
+  ],
+  [
+   {
+    "texto": "del",
+    "inicioMs": 28046,
+    "finMs": 28266
+   },
+   {
+    "texto": "camino,",
+    "inicioMs": 28266,
+    "finMs": 28766
+   },
+   {
+    "texto": "un",
+    "inicioMs": 28986,
+    "finMs": 29086
+   },
+   {
+    "texto": "pueblo.",
+    "inicioMs": 29086,
+    "finMs": 29366
+   }
+  ],
+  [
+   {
+    "texto": "En",
+    "inicioMs": 30132,
+    "finMs": 30262
+   },
+   {
+    "texto": "silencio",
+    "inicioMs": 30262,
+    "finMs": 30862
+   },
+   {
+    "texto": "absoluto.",
+    "inicioMs": 30862,
+    "finMs": 31642
+   }
+  ],
+  [
+   {
+    "texto": "Sin",
+    "inicioMs": 32204,
+    "finMs": 32474
+   },
+   {
+    "texto": "niños.",
+    "inicioMs": 32474,
+    "finMs": 32774
+   }
+  ],
+  [
+   {
+    "texto": "Sin",
+    "inicioMs": 33338,
+    "finMs": 33568
+   },
+   {
+    "texto": "música.",
+    "inicioMs": 33568,
+    "finMs": 34028
+   }
+  ],
+  [
+   {
+    "texto": "Sin",
+    "inicioMs": 34516,
+    "finMs": 34766
+   },
+   {
+    "texto": "saludos.",
+    "inicioMs": 34766,
+    "finMs": 35446
+   }
+  ],
+  [
+   {
+    "texto": "Toca",
+    "inicioMs": 36258,
+    "finMs": 36548
+   },
+   {
+    "texto": "una",
+    "inicioMs": 36548,
+    "finMs": 36728
+   },
+   {
+    "texto": "puerta",
+    "inicioMs": 36728,
+    "finMs": 37068
+   }
+  ],
+  [
+   {
+    "texto": "y",
+    "inicioMs": 37595,
+    "finMs": 37705
+   },
+   {
+    "texto": "enseña",
+    "inicioMs": 37705,
+    "finMs": 38265
+   },
+   {
+    "texto": "una",
+    "inicioMs": 38265,
+    "finMs": 38445
+   },
+   {
+    "texto": "foto.",
+    "inicioMs": 38445,
+    "finMs": 38785
+   }
+  ],
+  [
+   {
+    "texto": "El",
+    "inicioMs": 39532,
+    "finMs": 39642
+   },
+   {
+    "texto": "aldeano",
+    "inicioMs": 39642,
+    "finMs": 40162
+   },
+   {
+    "texto": "la",
+    "inicioMs": 40162,
+    "finMs": 40322
+   },
+   {
+    "texto": "mira...",
+    "inicioMs": 40322,
+    "finMs": 40562
+   }
+  ],
+  [
+   {
+    "texto": "¡y",
+    "inicioMs": 41552,
+    "finMs": 41682
+   },
+   {
+    "texto": "agarra",
+    "inicioMs": 41682,
+    "finMs": 42122
+   },
+   {
+    "texto": "un",
+    "inicioMs": 42122,
+    "finMs": 42342
+   },
+   {
+    "texto": "hacha!",
+    "inicioMs": 42342,
+    "finMs": 42762
+   }
+  ],
+  [
+   {
+    "texto": "Afuera,",
+    "inicioMs": 43440,
+    "finMs": 43850
+   },
+   {
+    "texto": "los",
+    "inicioMs": 44010,
+    "finMs": 44100
+   },
+   {
+    "texto": "demás",
+    "inicioMs": 44100,
+    "finMs": 44410
+   }
+  ],
+  [
+   {
+    "texto": "ya",
+    "inicioMs": 44410,
+    "finMs": 44750
+   },
+   {
+    "texto": "se",
+    "inicioMs": 44750,
+    "finMs": 44930
+   },
+   {
+    "texto": "están",
+    "inicioMs": 44930,
+    "finMs": 45250
+   },
+   {
+    "texto": "reuniendo.",
+    "inicioMs": 45250,
+    "finMs": 45870
+   }
+  ],
+  [
+   {
+    "texto": "Cualquiera",
+    "inicioMs": 46693,
+    "finMs": 47183
+   },
+   {
+    "texto": "saldría",
+    "inicioMs": 47183,
+    "finMs": 47823
+   },
+   {
+    "texto": "corriendo.",
+    "inicioMs": 47823,
+    "finMs": 48383
+   }
+  ],
+  [
+   {
+    "texto": "Él",
+    "inicioMs": 48932,
+    "finMs": 49122
+   },
+   {
+    "texto": "no",
+    "inicioMs": 49122,
+    "finMs": 49302
+   },
+   {
+    "texto": "puede.",
+    "inicioMs": 49302,
+    "finMs": 49682
+   }
+  ],
+  [
+   {
+    "texto": "Tiene",
+    "inicioMs": 50259,
+    "finMs": 50589
+   },
+   {
+    "texto": "que",
+    "inicioMs": 50589,
+    "finMs": 50769
+   },
+   {
+    "texto": "entrar.",
+    "inicioMs": 50769,
+    "finMs": 51149
+   }
+  ],
+  [
+   {
+    "texto": "Él",
+    "inicioMs": 51850,
+    "finMs": 52020
+   },
+   {
+    "texto": "solo,",
+    "inicioMs": 52020,
+    "finMs": 52340
+   }
+  ],
+  [
+   {
+    "texto": "en",
+    "inicioMs": 52885,
+    "finMs": 53015
+   },
+   {
+    "texto": "la",
+    "inicioMs": 53015,
+    "finMs": 53135
+   }
+  ],
+  [
+   {
+    "texto": "boca",
+    "inicioMs": 53135,
+    "finMs": 53415
+   },
+   {
+    "texto": "del",
+    "inicioMs": 53415,
+    "finMs": 53715
+   },
+   {
+    "texto": "lobo.",
+    "inicioMs": 53715,
+    "finMs": 54055
+   }
+  ]
+ ]
+}
